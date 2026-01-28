@@ -1,0 +1,815 @@
+Player,Team,Season,ClassYear,G,MP,FGA,FTA,AST,TOV,STL,BLK,DRB,3P,FG,FT,TRB
+Alex Ensor,AZ Compass Prep,2025-26,,2,7.0,1,0,0,1,0,3,1,0,1,0,2
+Demarcus Henry,AZ Compass Prep,2025-26,,3,27.33,26,6,10,5,5,2,15,2,11,5,22
+Elijah Summers,AZ Compass Prep,2025-26,,3,15.33,5,0,1,0,1,2,4,0,2,0,5
+James Turner,AZ Compass Prep,2025-26,,2,15.0,5,2,1,1,0,1,3,1,3,2,5
+Kaden House,AZ Compass Prep,2025-26,,3,25.33,30,19,13,2,10,2,11,1,14,15,13
+Kalek House,AZ Compass Prep,2025-26,,3,25.0,32,6,6,3,7,1,8,11,20,4,12
+Malachi Kaffey,AZ Compass Prep,2025-26,,1,4.0,1,0,0,0,0,0,0,1,1,0,0
+Quincy Wadley,AZ Compass Prep,2025-26,,3,20.0,25,11,5,10,3,1,10,3,9,7,12
+Rajan Roberts,AZ Compass Prep,2025-26,,3,15.67,20,0,4,4,4,0,10,2,8,0,10
+Tripp Haywood,AZ Compass Prep,2025-26,,3,10.33,16,2,5,5,4,0,3,3,8,2,3
+Willie Piggott,AZ Compass Prep,2025-26,,3,5.0,2,2,1,0,1,1,0,0,0,1,0
+Antonio Pemberton,Brewster Academy,2025-26,,2,31.0,31,1,8,5,3,1,1,3,12,1,3
+Brayden Jones,Brewster Academy,2025-26,,2,24.0,3,4,2,5,4,5,12,0,2,3,14
+Darien Moore,Brewster Academy,2025-26,,2,22.0,11,4,4,3,5,1,5,2,4,2,6
+Kaiden Francis,Brewster Academy,2025-26,,2,6.5,2,0,1,1,0,0,1,0,0,0,1
+Mark Burns,Brewster Academy,2025-26,,1,1.0,0,0,0,0,0,0,0,0,0,0,0
+Markus Kerr,Brewster Academy,2025-26,,2,31.5,21,12,3,5,2,2,9,2,10,9,12
+Michai White,Brewster Academy,2025-26,,2,27.0,23,8,4,2,6,1,2,2,11,6,5
+Reece Ayala,Brewster Academy,2025-26,,2,14.0,5,4,1,0,1,0,4,0,0,4,5
+Tayden Langdon,Brewster Academy,2025-26,,2,3.5,1,2,0,0,1,0,0,0,0,2,0
+Ater Maker Bol,CATS Academy,2025-26,,1,22.0,1,0,0,2,0,0,6,0,1,0,7
+Cheick-Oumar Fadiga,CATS Academy,2025-26,,1,21.0,8,2,2,1,2,1,1,0,3,1,3
+Jaxson Terry,CATS Academy,2025-26,,1,19.0,11,0,0,2,0,1,6,0,3,0,6
+Josiah Adamson,CATS Academy,2025-26,,1,25.0,5,0,2,3,1,1,0,0,1,0,1
+Nelson Mboudjika,CATS Academy,2025-26,,1,13.0,3,2,0,1,0,1,1,0,2,1,2
+Nicolas Mitrovic,CATS Academy,2025-26,,1,28.0,11,7,0,2,2,2,1,1,7,6,3
+Valdis Valters,CATS Academy,2025-26,,1,32.0,5,4,5,4,1,0,1,1,2,3,1
+Aliou Dioum,CIA Bella Vista,2025-26,,3,11.0,12,0,0,0,1,2,9,0,4,0,11
+Amadou Seini,CIA Bella Vista,2025-26,,3,12.67,6,4,0,4,1,2,8,0,3,0,16
+Gildas Gimenez,CIA Bella Vista,2025-26,,3,12.67,4,0,3,3,0,0,3,0,1,0,4
+Jalen White,CIA Bella Vista,2025-26,,3,13.33,13,4,2,1,2,0,4,5,6,2,4
+Liam Mitakaro,CIA Bella Vista,2025-26,,3,14.67,12,10,4,8,2,0,5,3,8,6,6
+Lyris Robinson,CIA Bella Vista,2025-26,,3,18.33,21,4,2,2,0,0,1,4,10,3,11
+Miles Sadler,CIA Bella Vista,2025-26,,3,22.33,46,11,16,9,7,0,3,9,24,10,4
+Mohammed Ndao,CIA Bella Vista,2025-26,,3,13.33,7,4,5,3,3,3,5,1,5,2,7
+Paul Osaruyi,CIA Bella Vista,2025-26,,3,20.33,25,6,3,4,3,2,13,0,12,4,14
+Vaugh Karvala,CIA Bella Vista,2025-26,,1,27.0,11,7,2,0,0,0,3,1,3,4,4
+Vaughn Karvala,CIA Bella Vista,2025-26,,2,18.5,12,4,2,0,0,1,7,3,6,2,7
+BJ Houston,Christ School,2025-26,,3,11.0,4,0,0,2,1,1,2,0,2,0,4
+Hudson Hatch,Christ School,2025-26,,3,24.0,16,4,3,3,1,1,6,0,6,3,14
+Jeremy Horton,Christ School,2025-26,,3,12.33,6,0,0,1,0,0,5,0,0,0,9
+Job Gresham,Christ School,2025-26,,2,4.0,0,0,0,0,0,0,0,0,0,0,0
+Kingston Whitty,Christ School,2025-26,,3,30.0,59,15,10,10,2,0,5,9,19,13,8
+Koen Booker,Christ School,2025-26,,3,21.33,6,6,4,5,1,0,11,0,2,6,20
+Micah Goodlow,Christ School,2025-26,,3,27.33,29,7,6,12,0,0,3,7,10,6,4
+Skyler Ellis,Christ School,2025-26,,3,24.33,33,4,0,3,4,2,5,6,11,4,13
+Trevor Manhertz,Christ School,2025-26,,1,19.0,14,4,1,3,2,1,0,5,7,3,0
+Tyler Jones,Christ School,2025-26,,1,2.0,0,0,0,0,0,0,0,0,0,0,0
+Atuka Bakhtadze,Dream City Christian,2025-26,,5,10.0,10,0,5,4,2,2,4,0,7,0,8
+C Hutchinson,Dream City Christian,2025-26,,2,10.5,8,0,1,1,0,0,2,2,3,0,3
+Caeden Hutcherson,Dream City Christian,2025-26,,3,11.33,7,1,3,3,0,0,4,1,4,1,6
+Chris Brown,Dream City Christian,2025-26,,5,22.2,21,13,16,9,1,15,23,2,9,10,34
+Ehikue Asemota,Dream City Christian,2025-26,,2,1.0,0,0,0,0,0,0,0,0,0,0,0
+Ikenna Alozie,Dream City Christian,2025-26,,5,26.2,52,15,16,22,9,3,23,11,26,9,24
+"Jr.,Mateen Cleaves",Dream City Christian,2025-26,,5,20.6,31,10,9,8,4,0,10,4,9,8,12
+Keaundre Morris,Dream City Christian,2025-26,,5,25.4,34,6,9,6,4,1,10,9,17,4,10
+Kendyn Grant,Dream City Christian,2025-26,,4,10.0,7,2,2,0,0,0,3,5,5,0,4
+Malachi Jordan,Dream City Christian,2025-26,Jr.,5,27.0,62,19,11,15,11,2,8,11,37,15,13
+Martray Bagley,Dream City Christian,2025-26,,5,11.6,14,2,2,1,1,0,7,5,6,1,8
+Nicolas Karpenko,Dream City Christian,2025-26,,2,4.0,0,0,0,0,0,0,0,0,0,0,0
+Brayden Williams,Faith Family,2025-26,,4,11.0,15,0,4,2,0,0,3,4,8,0,6
+Derrick James,Faith Family,2025-26,,1,2.0,1,0,0,0,0,0,1,0,0,0,2
+Gallagher Placide,Faith Family,2025-26,,4,19.0,28,12,9,2,5,3,9,5,14,8,17
+Gavin Placide,Faith Family,2025-26,,4,27.5,36,20,11,2,6,4,15,1,21,9,26
+Josiah Jones,Faith Family,2025-26,,4,15.0,12,5,7,5,1,0,5,3,4,4,7
+Josiah Rose,Faith Family,2025-26,,4,27.0,44,15,16,6,4,1,10,8,19,13,22
+"Jr.,Maurius Miles",Faith Family,2025-26,,3,4.0,4,0,0,1,0,0,1,0,0,0,1
+Kayden Johnson,Faith Family,2025-26,,3,22.33,21,5,14,8,2,0,8,4,8,3,9
+Maxwell Moody,Faith Family,2025-26,,3,8.33,6,0,5,4,3,0,1,1,2,0,3
+Micah Huland,Faith Family,2025-26,,1,2.0,0,0,1,0,0,0,0,0,0,0,0
+Tayshaun Williams,Faith Family,2025-26,,4,17.75,26,0,3,4,5,2,6,5,11,0,7
+Xavier Young,Faith Family,2025-26,,4,15.75,18,12,2,2,3,4,10,1,11,8,17
+Aradan Diane,Iowa United,2025-26,,1,24.0,6,0,0,2,0,1,8,0,5,0,9
+Arafan Diane,Iowa United,2025-26,,1,29.0,7,0,4,4,1,1,5,0,7,0,6
+Avery Huston,Iowa United,2025-26,,3,27.67,35,9,6,5,0,0,10,7,16,8,10
+Favour Nkemka,Iowa United,2025-26,,3,20.0,25,12,5,7,4,1,7,3,13,9,8
+Godson Okokoh,Iowa United,2025-26,,3,17.67,13,4,2,2,2,0,5,3,3,1,10
+Jameson Scharnberg,Iowa United,2025-26,,3,17.67,5,0,2,3,0,0,1,2,3,0,1
+Jordan Sigmon,Iowa United,2025-26,,2,30.0,25,0,12,4,2,0,6,6,14,0,7
+Mading Kuany,Iowa United,2025-26,,3,16.67,16,0,3,7,2,4,10,1,7,0,11
+Paulino Majok,Iowa United,2025-26,,2,4.0,0,0,0,1,0,0,0,0,0,0,0
+Quincy Wright,Iowa United,2025-26,,3,4.67,2,0,0,1,0,0,1,0,0,0,1
+Youri Warren,Iowa United,2025-26,,2,16.5,6,7,3,1,2,2,4,0,4,6,7
+Zivko Mirkovic,Iowa United,2025-26,Jr.,1,13.0,0,2,1,2,0,0,0,0,0,0,0
+Cuba Smith,La Lumiere School,2025-26,,1,4.0,0,0,1,0,0,0,1,0,0,0,1
+Devin Cleveland,La Lumiere School,2025-26,,2,22.5,13,2,3,3,1,1,4,2,3,2,6
+Ferlandes Wright,La Lumiere School,2025-26,,2,26.0,19,2,7,0,1,6,11,2,8,2,18
+Gabe Weis,La Lumiere School,2025-26,,2,16.0,14,0,5,2,1,3,5,2,6,0,8
+Gan Erdene-Solongo,La Lumiere School,2025-26,,2,7.0,2,0,0,0,0,2,4,0,1,0,5
+Jacob Webber,La Lumiere School,2025-26,,2,25.5,19,0,0,1,1,1,6,7,8,0,7
+Jonathon Sanderson,La Lumiere School,2025-26,,2,31.5,24,6,9,6,5,0,9,3,13,4,9
+Peyton Kemp,La Lumiere School,2025-26,,2,19.5,13,0,2,4,0,0,5,0,4,0,8
+Rivers Knight,La Lumiere School,2025-26,,2,20.0,15,3,1,1,0,2,2,4,5,2,5
+Akshay Setti,Link Academy,2025-26,,1,1.0,0,0,0,1,0,0,0,0,0,0,0
+Cameron Barnes,Link Academy,2025-26,,3,16.0,8,2,1,2,1,2,0,0,5,2,3
+Davion Thompson,Link Academy,2025-26,,3,22.0,26,15,11,3,1,0,8,7,11,12,9
+Ethan Taylor,Link Academy,2025-26,,3,11.33,10,0,2,5,0,2,6,0,5,0,12
+"Jr.,Carlos Medlock",Link Academy,2025-26,,3,26.67,35,13,4,2,5,1,6,6,18,12,8
+Keonte Greybear,Link Academy,2025-26,,2,9.0,11,0,1,1,2,0,2,2,5,0,2
+Luca Foster,Link Academy,2025-26,,3,21.0,29,10,4,3,0,1,5,8,12,8,9
+Quentin Stewart,Link Academy,2025-26,,1,2.0,0,0,0,0,0,0,0,0,0,0,0
+Rico Jackson,Link Academy,2025-26,,2,2.0,0,0,1,0,0,0,0,0,0,0,0
+Simeon Spencer,Link Academy,2025-26,,1,3.0,0,0,0,0,0,0,0,0,0,0,0
+Tajh Ariza,Link Academy,2025-26,,3,14.67,8,4,3,6,1,2,8,0,3,2,10
+Trent Perry,Link Academy,2025-26,,3,23.0,17,4,9,2,4,4,10,1,10,2,18
+Tristan Reed,Link Academy,2025-26,,3,15.0,13,13,1,5,0,5,9,0,8,5,18
+Wyatt Clemence,Link Academy,2025-26,,1,3.0,0,0,0,0,0,0,0,0,0,0,0
+Christian Proctor,Long Island Lutheran,2025-26,,2,15.0,10,2,1,1,0,1,4,2,3,2,6
+Henry Beckett,Long Island Lutheran,2025-26,,2,5.5,3,2,1,0,0,0,1,2,2,0,1
+Ike Davids,Long Island Lutheran,2025-26,,2,12.5,4,4,0,3,0,1,2,0,1,3,6
+"Jr.,Jamaal McKnight",Long Island Lutheran,2025-26,,2,26.5,20,7,8,5,2,0,6,2,8,6,9
+Kaur Tomann,Long Island Lutheran,2025-26,,2,22.5,11,16,1,3,0,1,10,0,3,11,12
+Kayden Allen,Long Island Lutheran,2025-26,,2,20.0,24,5,4,3,0,0,5,1,9,4,7
+Moussa Kamissoko,Long Island Lutheran,2025-26,,2,27.0,15,2,4,4,2,5,5,1,5,1,12
+Omar Essam Hassanin,Long Island Lutheran,2025-26,,2,4.5,2,4,0,0,0,1,0,0,0,3,2
+Peyton Howell,Long Island Lutheran,2025-26,,2,10.0,4,1,4,1,2,0,0,0,2,0,0
+TJ Crumble,Long Island Lutheran,2025-26,,2,16.5,8,6,1,7,0,0,1,1,6,2,3
+Beau Daniels,Montverde Academy,2025-26,,3,23.67,15,6,2,3,2,6,3,0,10,2,10
+Dhani Miller,Montverde Academy,2025-26,,3,25.33,35,6,10,5,5,0,12,3,14,5,19
+Javion Tyndale,Montverde Academy,2025-26,,3,15.0,13,10,11,4,2,0,2,2,5,7,3
+Jayden Hodge,Montverde Academy,2025-26,,3,29.0,31,6,3,1,5,2,8,1,22,1,19
+Joe Philon,Montverde Academy,2025-26,,3,19.0,22,6,0,6,6,0,12,1,8,5,16
+Lincoln Cosby,Montverde Academy,2025-26,,3,14.67,18,4,2,2,2,1,7,1,7,1,9
+Malachi Booker,Montverde Academy,2025-26,,2,8.0,2,0,0,2,0,1,2,0,1,0,4
+Nikos Koulisianis,Montverde Academy,2025-26,,1,2.0,0,0,0,1,0,0,1,0,0,0,1
+Oneal Delancy,Montverde Academy,2025-26,,3,23.67,35,6,6,6,5,1,8,4,10,6,11
+Sebastian Ndour,Montverde Academy,2025-26,,3,2.0,0,0,0,1,0,0,0,0,0,0,0
+Trace Lopez,Montverde Academy,2025-26,,2,2.5,1,0,0,2,0,0,1,0,0,0,2
+Ethan Mgbako,Oak Hill Academy,2025-26,,5,28.6,71,17,15,10,9,2,14,17,36,15,21
+Janon Singh,Oak Hill Academy,2025-26,,3,15.0,13,3,2,0,3,1,1,0,8,1,5
+Jayden Newell,Oak Hill Academy,2025-26,,4,3.25,1,0,3,1,1,0,1,0,0,0,1
+Julius Kimani,Oak Hill Academy,2025-26,,3,3.33,1,4,1,0,0,0,2,0,1,2,3
+Kam Lawson,Oak Hill Academy,2025-26,,1,15.0,3,2,2,1,2,0,5,0,1,2,6
+Kamari Lawson,Oak Hill Academy,2025-26,,4,25.0,25,11,10,9,4,0,6,4,12,8,10
+Kimario Sherman,Oak Hill Academy,2025-26,,5,10.0,4,6,0,3,0,3,3,0,1,4,4
+Korie Corbett,Oak Hill Academy,2025-26,,5,27.2,33,23,9,7,6,3,18,3,18,17,25
+Kuol Kuol,Oak Hill Academy,2025-26,,5,21.4,40,5,5,8,4,3,15,5,18,4,27
+LJ Smith,Oak Hill Academy,2025-26,,5,31.2,68,11,17,8,2,2,24,13,31,10,28
+Mark Leung,Oak Hill Academy,2025-26,,1,1.0,0,0,0,0,0,0,0,0,0,0,0
+Tyler Hallier,Oak Hill Academy,2025-26,,1,2.0,0,0,0,0,0,0,0,0,0,0,0
+Zyon McClone,Oak Hill Academy,2025-26,,3,5.67,4,0,0,0,1,1,0,1,2,0,2
+Zyon McGlone,Oak Hill Academy,2025-26,Fr.,2,2.5,1,0,1,0,0,0,0,0,0,0,0
+Aidan Dayco-Green,Spire Institute Academy,2025-26,,3,2.67,0,0,0,0,0,0,0,0,0,0,0
+Aiden Derkack,Spire Institute Academy,2025-26,,3,28.67,25,20,7,5,8,0,13,3,16,15,21
+Charles Pur,Spire Institute Academy,2025-26,,3,9.0,7,0,0,2,1,4,3,0,1,0,5
+Darrell Davis,Spire Institute Academy,2025-26,,3,28.0,27,9,20,6,6,0,14,1,10,7,15
+Dorian Rimaldo-Komlan,Spire Institute Academy,2025-26,,3,19.67,23,0,1,3,1,1,4,0,21,0,11
+Jalen Parker,Spire Institute Academy,2025-26,,3,4.33,4,0,0,1,0,0,0,1,1,0,1
+Jaylan Mitchell,Spire Institute Academy,2025-26,,3,12.0,6,0,4,1,1,0,4,2,3,0,9
+King Gibson,Spire Institute Academy,2025-26,,3,30.0,37,16,12,7,4,2,5,7,16,14,10
+Nolan Nelson,Spire Institute Academy,2025-26,,2,2.0,1,0,0,0,0,0,0,1,1,0,0
+Tarris Bouie,Spire Institute Academy,2025-26,,3,24.33,31,15,4,8,8,0,9,2,15,10,11
+Abraham Taiwo,Sunrise Christian Academy,2025-26,,4,21.75,13,6,0,2,1,1,11,0,7,5,16
+Aiden Fyfe,Sunrise Christian Academy,2025-26,,4,29.25,26,2,12,13,3,0,9,4,9,1,10
+Avery Moses,Sunrise Christian Academy,2025-26,,4,24.5,33,15,5,11,2,1,13,6,12,13,18
+Ben Dzabatou,Sunrise Christian Academy,2025-26,,4,6.75,3,2,1,3,0,1,3,0,3,1,6
+Ben McKinney,Sunrise Christian Academy,2025-26,,1,4.0,0,0,0,1,0,0,0,0,0,0,0
+Christian Matos,Sunrise Christian Academy,2025-26,,4,28.25,42,24,7,8,9,1,14,11,20,22,15
+Eugen Tatunciac,Sunrise Christian Academy,2025-26,,2,1.5,1,0,0,0,0,0,0,0,0,0,0
+Jon Dzabatou,Sunrise Christian Academy,2025-26,,4,10.5,12,1,2,1,3,1,6,0,6,0,8
+Omar Karem,Sunrise Christian Academy,2025-26,,4,14.25,19,3,2,5,3,0,3,5,7,3,6
+Stefan Marjanovic,Sunrise Christian Academy,2025-26,,4,22.5,21,13,4,12,2,3,8,0,10,8,16
+Zach Dashiell,Sunrise Christian Academy,2025-26,,1,2.0,0,0,0,0,0,0,0,0,0,0,0
+Chase Givens,Tennessee Collegiate Academy,2025-26,,3,10.0,6,0,5,1,0,0,2,1,1,0,4
+Christian Gibson,Tennessee Collegiate Academy,2025-26,,3,25.67,36,6,2,5,1,1,5,1,14,2,8
+D'Nharayane Vital,Tennessee Collegiate Academy,2025-26,,3,12.33,7,2,0,1,0,3,4,0,2,1,7
+Jaxon Hardaway,Tennessee Collegiate Academy,2025-26,,3,10.0,6,4,0,2,2,1,3,0,4,2,6
+Josiah Sanders,Tennessee Collegiate Academy,2025-26,,3,16.33,12,4,2,6,2,1,4,1,5,2,6
+Keeper Jackson,Tennessee Collegiate Academy,2025-26,,3,20.67,20,5,2,3,0,0,9,4,9,5,12
+Lincoln Vinson,Tennessee Collegiate Academy,2025-26,,3,23.0,24,4,2,0,2,0,10,6,9,3,13
+Mason Williams,Tennessee Collegiate Academy,2025-26,,3,27.33,22,14,9,6,2,1,10,1,11,13,12
+Nate Miles,Tennessee Collegiate Academy,2025-26,,3,13.0,16,8,1,4,1,0,13,2,7,5,16
+Ryder Malm,Tennessee Collegiate Academy,2025-26,Fr.,1,5.0,1,0,0,1,0,0,0,0,0,0,0
+David Massengo,The St. James,2025-26,,3,13.33,6,3,0,5,0,2,5,0,4,1,7
+Diego Rojas-Joy,The St. James,2025-26,,3,18.0,19,8,2,4,0,1,2,3,8,3,2
+Emmanuel Kamara,The St. James,2025-26,,3,15.33,10,2,0,2,1,3,5,0,8,1,9
+Jacoby Briscoe,The St. James,2025-26,,3,27.67,28,10,3,9,4,1,10,7,11,5,16
+Joel Kabugi,The St. James,2025-26,,3,9.67,5,0,2,2,1,0,3,1,2,0,6
+Joseph Nunez,The St. James,2025-26,,3,26.33,29,12,3,7,3,0,6,1,9,5,10
+Judah Bontemps,The St. James,2025-26,,3,24.67,28,13,5,4,4,0,4,1,9,7,4
+Luis Carillo-Moss,The St. James,2025-26,,2,7.5,2,0,0,0,1,0,0,0,0,0,2
+Luis Carrillo-Moss,The St. James,2025-26,,1,10.0,2,0,1,1,3,0,3,0,1,0,4
+Malachi Terrell,The St. James,2025-26,,2,25.0,17,8,5,5,3,0,6,0,8,6,9
+Anthony Felesi,Utah Prep,2025-26,,4,31.5,65,19,14,9,15,2,25,7,45,11,37
+Daniel Ogoemeka,Utah Prep,2025-26,,4,9.75,4,2,1,3,0,1,3,0,2,0,6
+Djafar Silimana,Utah Prep,2025-26,,4,18.75,16,6,4,11,1,4,13,0,12,4,23
+Jackson Kiss,Utah Prep,2025-26,,4,25.0,21,7,16,23,6,10,16,1,11,6,23
+Jayden Cecil,Utah Prep,2025-26,,4,27.0,53,2,9,13,3,0,6,12,18,0,9
+Josiah Stroughter,Utah Prep,2025-26,,4,26.5,33,5,22,10,6,3,9,5,12,4,10
+Maz T,Utah Prep,2025-26,,1,3.0,0,0,0,0,0,0,0,0,0,0,0
+Maz Taylor,Utah Prep,2025-26,,2,7.0,7,0,1,4,0,0,2,4,5,0,2
+Noah Darden,Utah Prep,2025-26,,3,12.0,3,0,4,3,1,0,1,1,2,0,2
+Noah TBA,Utah Prep,2025-26,,1,12.0,5,0,1,0,1,0,2,0,2,0,2
+Orion Cobb,Utah Prep,2025-26,,1,3.0,0,0,1,0,0,1,1,0,0,0,1
+Tyrone Uwandu,Utah Prep,2025-26,,3,6.0,8,2,1,1,1,0,0,0,0,2,0
+Boyuan Zhang,Veritas Academy,2025-26,,4,24.75,55,23,6,9,2,1,18,10,24,19,26
+CJ Richardson,Veritas Academy,2025-26,,4,26.0,39,6,15,7,4,0,4,9,15,4,7
+Dimitrios Ntapsis,Veritas Academy,2025-26,,3,7.0,3,6,0,2,0,2,5,0,2,3,10
+Heath French,Veritas Academy,2025-26,,2,9.0,8,3,0,2,1,0,1,0,3,1,1
+Jalen Grant,Veritas Academy,2025-26,,3,14.67,19,11,1,5,1,0,4,3,5,10,4
+Javez Coleby,Veritas Academy,2025-26,,4,9.0,5,2,0,1,0,0,7,0,2,2,12
+Joshua Powell,Veritas Academy,2025-26,,4,19.5,26,3,10,3,1,0,8,5,9,1,16
+Keitho Johnson,Veritas Academy,2025-26,,1,5.0,8,0,0,1,0,0,1,3,5,0,1
+Precious Sam,Veritas Academy,2025-26,,4,14.0,9,4,0,6,4,3,14,0,5,2,20
+Rayane Solhi,Veritas Academy,2025-26,,4,25.75,31,5,14,7,8,1,9,3,15,2,12
+Whitfield Ching Jr,Veritas Academy,2025-26,,2,8.5,1,0,2,0,0,0,2,0,0,0,3
+Whitfield ChingJr,Veritas Academy,2025-26,,2,13.5,2,2,2,3,3,0,1,0,0,2,1
+William Mulumba,Veritas Academy,2025-26,,2,16.0,13,1,0,0,0,1,4,1,8,0,7
+Chidi Nwigwe,Wasatch Academy,2025-26,,4,24.75,34,8,8,4,6,1,16,2,19,4,24
+Jayden Johnson,Wasatch Academy,2025-26,,4,10.75,10,2,3,3,1,2,4,2,3,1,4
+Junior County,Wasatch Academy,2025-26,,4,32.0,44,7,10,6,2,0,14,7,18,5,24
+Katrelle Harmon,Wasatch Academy,2025-26,,4,27.0,34,16,9,8,5,0,5,7,15,15,6
+Mana Winitana,Wasatch Academy,2025-26,,4,17.75,22,10,8,4,3,0,2,5,11,8,4
+Mariano Manciel,Wasatch Academy,2025-26,,4,24.0,38,3,12,7,5,0,12,6,14,3,16
+Strahinja Zelic,Wasatch Academy,2025-26,,4,5.5,1,0,1,0,0,0,0,0,0,0,1
+Vuk Lazarevic,Wasatch Academy,2025-26,,4,18.25,18,9,2,3,6,3,8,1,11,6,16
+Davis Fogle,AZ Compass Prep,2024-25,Sr.,9,27.33,89,28,18,8,11,5,22,11,36,19,40
+Elijah Summers,AZ Compass Prep,2024-25,,2,1.0,0,0,0,0,0,0,0,0,0,0,0
+Jacob Lanier,AZ Compass Prep,2024-25,,5,14.6,16,13,6,4,3,0,4,2,4,10,5
+Jacob Williford,AZ Compass Prep,2024-25,,1,1.0,0,0,0,0,0,0,0,0,0,0,0
+Jaden Vance,AZ Compass Prep,2024-25,,6,20.67,36,6,7,2,4,2,12,7,14,5,17
+Jeremiah Green,AZ Compass Prep,2024-25,Sr.,9,24.44,55,20,24,20,4,1,12,4,19,16,14
+Kaden House,AZ Compass Prep,2024-25,Jr.,10,25.6,97,56,30,21,26,8,22,4,46,40,35
+Kalek House,AZ Compass Prep,2024-25,Jr.,11,27.64,85,22,30,13,28,8,28,17,30,19,39
+Miikka Muurinen,AZ Compass Prep,2024-25,Jr.,10,20.0,75,21,7,16,8,6,33,7,30,9,46
+Mikka Muurinen,AZ Compass Prep,2024-25,,1,25.0,4,3,1,4,1,0,3,1,1,3,3
+Nicholas Randall,AZ Compass Prep,2024-25,Sr.,11,17.0,42,35,4,15,4,7,23,0,22,20,42
+Nizir Cannady,AZ Compass Prep,2024-25,,2,8.5,3,0,2,3,0,0,0,0,1,0,0
+Precious Saan,AZ Compass Prep,2024-25,,1,3.0,1,0,1,0,0,0,0,0,1,0,1
+Quincy Wadley,AZ Compass Prep,2024-25,Jr.,1,17.0,7,5,1,2,1,0,3,0,0,2,4
+Tegra Makabu,AZ Compass Prep,2024-25,Jr.,3,5.33,2,2,1,0,1,0,3,0,1,0,4
+Zaire Richardson,AZ Compass Prep,2024-25,,4,7.5,3,2,2,0,0,0,0,1,2,1,1
+Antonio Pemberton,Brewster Academy,2024-25,So.,12,12.5,38,4,31,7,12,0,7,5,18,4,9
+Ater Bol-Meen,Brewster Academy,2024-25,,10,2.7,9,2,1,2,0,1,5,1,3,1,6
+Clyde Walters,Brewster Academy,2024-25,Jr.,12,8.17,14,6,9,9,7,1,16,0,5,5,18
+Darien Moore,Brewster Academy,2024-25,Jr.,12,22.67,78,13,21,17,8,7,19,8,24,8,37
+Ebuka Okorie,Brewster Academy,2024-25,Sr.,12,30.0,107,28,33,12,15,6,27,21,57,24,36
+Jadon Holmes,Brewster Academy,2024-25,Sr.,1,3.0,0,0,0,0,0,0,1,0,0,0,1
+Killyan Toure,Brewster Academy,2024-25,Sr.,12,24.0,85,20,28,24,16,3,27,11,43,19,35
+Nnadalu Noble,Brewster Academy,2024-25,Sr.,5,3.8,3,1,2,2,0,0,0,0,1,0,0
+Parth Miglani,Brewster Academy,2024-25,,5,1.0,0,0,0,0,0,0,0,0,0,0,0
+Preston Fowler,Brewster Academy,2024-25,Sr.,11,31.0,110,23,18,16,9,7,57,25,49,18,82
+Sebastian Wilkins,Brewster Academy,2024-25,Jr.,12,29.58,124,40,22,24,12,4,74,11,59,27,92
+Aginaldo Neto,CIA Bella Vista,2024-25,,8,17.88,45,23,11,19,6,0,7,4,22,17,9
+Aginalo Neto,CIA Bella Vista,2024-25,,1,22.0,9,2,0,5,1,0,2,1,3,2,3
+Aliou Dioum,CIA Bella Vista,2024-25,,9,16.11,44,18,1,12,6,13,32,2,16,13,44
+Austin Goode,CIA Bella Vista,2024-25,,9,12.11,27,8,7,3,3,3,26,3,16,6,35
+Jaion Pitt,CIA Bella Vista,2024-25,,9,25.33,58,36,16,14,7,9,29,2,30,20,48
+Lucas Toukam,CIA Bella Vista,2024-25,,9,14.33,23,11,1,4,5,3,12,1,10,5,19
+Miles Sadler,CIA Bella Vista,2024-25,,9,26.0,118,35,41,25,24,0,37,19,54,27,39
+Noah George,CIA Bella Vista,2024-25,,9,21.44,59,22,9,11,4,0,11,7,11,14,15
+Paul Osaruyi,CIA Bella Vista,2024-25,,1,11.0,1,0,0,0,0,1,1,0,0,0,1
+Paul Osaruyri,CIA Bella Vista,2024-25,,8,15.5,26,5,2,5,4,4,24,2,16,2,29
+Rokim Green,CIA Bella Vista,2024-25,,9,16.0,74,8,10,7,12,1,15,15,29,7,20
+Chase Foster,Img Academy,2024-25,Jr.,8,15.88,21,0,1,3,7,4,25,4,10,0,31
+Cody Pech,Img Academy,2024-25,Jr.,1,14.0,1,0,0,2,0,2,1,0,0,0,1
+Cody Peck,Img Academy,2024-25,,9,14.11,11,4,1,4,2,9,12,1,3,2,18
+Cody Peek,Img Academy,2024-25,,1,8.0,0,0,0,0,0,0,0,0,0,0,0
+Darius Acuff Jr,Img Academy,2024-25,,11,31.89,236,52,56,29,18,2,35,25,102,37,37
+Felipe Quinones,Img Academy,2024-25,Jr.,9,21.0,35,11,19,16,3,3,15,6,17,6,25
+Jermal Jones Jr,Img Academy,2024-25,,8,22.38,34,3,7,3,8,3,12,4,24,3,19
+Jermel Jones,Img Academy,2024-25,Jr.,1,20.0,3,0,1,1,3,1,2,1,1,0,3
+Kareem Stagg,Img Academy,2024-25,Sr.,11,24.82,67,36,10,23,10,15,49,3,36,25,79
+Sadiq White Jr,Img Academy,2024-25,,11,27.78,84,22,12,17,7,10,49,3,54,11,67
+Trey Beamer,Img Academy,2024-25,Jr.,11,21.45,87,31,34,7,7,2,20,13,39,26,22
+Anton Strelnikov,La Lumiere School,2024-25,Sr.,11,14.18,26,6,3,8,2,8,15,1,12,4,25
+Chuck Love III,La Lumiere School,2024-25,Sr.,11,26.55,85,16,16,13,10,3,38,19,32,13,49
+Cuba Smith,La Lumiere School,2024-25,Jr.,3,5.0,1,0,1,1,0,0,2,0,0,0,2
+Danny Murray,La Lumiere School,2024-25,Sr.,10,7.8,5,2,3,4,0,0,6,2,2,1,6
+Darius Adams,La Lumiere School,2024-25,Sr.,11,28.36,154,65,28,33,15,2,31,18,55,56,42
+Grayson Bennett,La Lumiere School,2024-25,Sr.,11,12.36,16,2,1,4,4,10,10,0,12,0,19
+Jack Smiley,La Lumiere School,2024-25,Sr.,7,18.43,31,3,7,3,2,1,14,14,15,3,16
+Jalen Haralson,La Lumiere School,2024-25,Sr.,11,29.45,117,36,44,28,11,5,40,8,53,20,55
+Melvin Bell Jr,La Lumiere School,2024-25,Jr.,11,28.78,89,37,19,18,12,0,33,3,48,24,57
+Tommaso Fadda,La Lumiere School,2024-25,Sr.,1,1.0,0,0,0,0,0,0,0,0,0,0,0
+Tommasso Fadda,La Lumiere School,2024-25,,1,2.0,1,2,0,0,0,0,0,0,0,2,0
+Braylen Langley,Legacy Early College,2024-25,,10,20.0,37,15,12,16,11,3,19,3,17,7,37
+Bryson Wheatfall,Legacy Early College,2024-25,,6,30.17,84,40,9,16,9,3,9,4,33,26,20
+Dezhon Hall,Legacy Early College,2024-25,,11,30.6,117,18,24,22,9,1,13,9,34,16,19
+Dre Craig,Legacy Early College,2024-25,,1,14.0,1,2,0,0,0,0,3,0,0,1,3
+Eddie Cooke,Legacy Early College,2024-25,,9,28.22,106,28,21,21,4,4,45,10,34,20,62
+Isaiah Angel,Legacy Early College,2024-25,,4,5.0,1,2,1,0,0,1,1,0,1,0,2
+Isiah Angel,Legacy Early College,2024-25,,4,10.75,6,0,0,4,0,0,3,0,5,0,5
+Justin Bandy,Legacy Early College,2024-25,,8,22.38,47,7,5,20,7,0,28,9,17,4,33
+Justin Brandy,Legacy Early College,2024-25,,2,19.5,10,0,2,3,2,0,3,1,4,0,4
+Kwabena Jones,Legacy Early College,2024-25,,3,12.0,2,0,0,1,1,0,2,0,0,0,2
+Lance Barnes,Legacy Early College,2024-25,,11,29.36,88,38,30,26,29,0,21,3,45,20,32
+Robert Moore,Legacy Early College,2024-25,,4,19.25,36,8,3,9,2,0,17,8,13,5,21
+Zion McGee,Legacy Early College,2024-25,,10,7.1,5,2,6,7,2,0,8,0,1,1,10
+Amare Bynum,Link Academy,2024-25,Sr.,7,24.14,59,13,10,12,7,1,15,4,28,9,38
+Andre Igoudala,Link Academy,2024-25,,8,12.75,20,1,8,2,5,0,4,6,9,1,9
+Andre Iguodala,Link Academy,2024-25,Sr.,2,12.5,6,0,0,1,1,1,0,2,3,0,1
+Chris Cenac,Link Academy,2024-25,Sr.,11,24.45,106,38,12,26,16,10,74,5,49,31,97
+Cy Merrett,Link Academy,2024-25,Sr.,2,1.5,1,0,0,0,0,0,0,0,0,0,0
+Davion Hannah,Link Academy,2024-25,Sr.,9,25.11,73,32,12,18,10,9,14,6,30,23,30
+Jerry Easter,Link Academy,2024-25,Sr.,11,24.73,101,37,51,29,27,4,31,7,48,29,41
+John Clark,Link Academy,2024-25,Sr.,3,9.67,8,1,2,1,1,2,2,0,3,0,4
+Keonte Greybear,Link Academy,2024-25,Jr.,11,17.73,58,9,21,8,6,3,16,9,25,5,25
+Legend Smiley,Link Academy,2024-25,Sr.,11,24.55,64,4,11,17,6,5,12,15,25,3,18
+Malachi Jordan,Link Academy,2024-25,So.,5,3.6,1,0,0,1,0,1,4,0,0,0,5
+Shaw Seraphine,Link Academy,2024-25,Sr.,1,2.0,0,0,0,0,0,0,0,0,0,0,0
+Tayshawn Gipson,Link Academy,2024-25,So.,3,3.0,1,0,1,0,0,0,0,0,0,0,0
+Trent Perry,Link Academy,2024-25,Jr.,11,13.73,19,9,5,5,9,8,9,0,11,5,19
+Abraham Taiwo,Long Island Lutheran,2024-25,Fr.,8,4.25,2,4,0,4,0,0,7,0,1,0,9
+Alier Maluk,Long Island Lutheran,2024-25,,1,5.0,0,0,0,1,0,0,0,0,0,0,0
+Carter Abernathy,Long Island Lutheran,2024-25,,4,3.0,4,1,1,1,0,0,0,1,2,1,0
+Dylan Mingo,Long Island Lutheran,2024-25,Jr.,12,24.91,111,51,30,22,18,4,43,14,49,41,63
+Kayden Mingo,Long Island Lutheran,2024-25,Sr.,11,27.73,95,37,27,17,11,3,38,18,43,29,45
+Kiyan Anthony,Long Island Lutheran,2024-25,Sr.,7,23.86,72,34,11,6,6,2,8,8,29,24,10
+MJ Madison,Long Island Lutheran,2024-25,Jr.,8,20.88,39,11,7,18,1,3,22,0,23,7,30
+Max Tjongondjoza,Long Island Lutheran,2024-25,Fr.,2,3.5,1,0,0,1,0,1,2,1,1,0,3
+Maxx Tjongondjoza,Long Island Lutheran,2024-25,,1,4.0,2,0,0,0,0,0,1,1,1,0,1
+Maxx Tjongondoza,Long Island Lutheran,2024-25,,1,2.0,0,0,0,0,0,0,1,0,0,0,1
+Michael Madison,Long Island Lutheran,2024-25,,2,20.5,14,4,2,1,1,0,1,0,6,4,5
+Moussa Kamissoko,Long Island Lutheran,2024-25,So.,11,14.0,28,4,14,3,9,11,24,1,10,2,32
+Nico Onyekwere,Long Island Lutheran,2024-25,Sr.,11,18.0,54,7,1,6,6,15,38,2,32,3,54
+Nigel James,Long Island Lutheran,2024-25,Sr.,11,23.73,93,31,48,25,28,2,21,8,42,18,28
+Omar Essam,Long Island Lutheran,2024-25,Jr.,9,9.89,14,7,3,7,1,4,14,1,7,2,17
+Peyton Howell,Long Island Lutheran,2024-25,,6,2.33,4,0,2,1,0,0,1,0,0,0,2
+Aidan Dayco-Green,Montverde Academy,2024-25,,3,2.33,0,0,0,0,0,0,0,0,0,0,0
+Aiden Dayco-Green,Montverde Academy,2024-25,So.,1,9.0,1,0,1,0,0,0,1,0,0,0,1
+CJ Ingram,Montverde Academy,2024-25,,11,26.67,121,46,27,17,18,11,52,2,55,23,74
+Dante Allen,Montverde Academy,2024-25,Sr.,11,25.45,85,26,35,20,17,5,48,10,39,20,56
+Dhani Miller,Montverde Academy,2024-25,Jr.,11,12.18,33,16,19,10,12,0,17,10,13,11,22
+Gabe Weis,Montverde Academy,2024-25,Jr.,6,7.5,12,2,6,0,0,3,14,2,6,1,15
+Hakeem Weeks,Montverde Academy,2024-25,,1,8.0,1,0,0,0,0,1,1,0,1,0,2
+Hakeem Weems,Montverde Academy,2024-25,Sr.,10,12.6,30,10,6,7,3,11,18,2,14,6,29
+Hudson Greer,Montverde Academy,2024-25,Sr.,9,23.67,69,14,5,6,4,4,29,15,31,11,35
+Javion Tyndale,Montverde Academy,2024-25,So.,8,12.13,33,6,11,7,3,0,6,7,8,3,7
+Kayden Allen,Montverde Academy,2024-25,Jr.,10,18.2,82,15,25,17,4,0,17,8,38,12,24
+King Gibson,Montverde Academy,2024-25,,7,15.0,24,10,11,11,6,2,9,4,10,8,12
+Nikos Koulisianis,Montverde Academy,2024-25,,2,3.5,0,0,0,0,0,0,0,0,0,0,0
+Trace Lopez,Montverde Academy,2024-25,Fr.,2,3.5,1,0,0,0,0,0,1,0,1,0,1
+Trent Sisley,Montverde Academy,2024-25,Sr.,11,22.64,71,17,21,10,6,4,39,10,45,11,63
+Cheikh Bitege,Oak Hill Academy,2024-25,,1,3.0,0,0,0,0,0,0,1,0,0,0,1
+Cheikh Biteye,Oak Hill Academy,2024-25,,7,14.0,38,7,0,4,9,3,12,2,13,4,21
+D'Ante Woods,Oak Hill Academy,2024-25,,1,1.0,0,0,0,0,0,0,0,0,0,0,0
+DeMarco Johnson,Oak Hill Academy,2024-25,Jr.,10,29.44,72,12,32,28,17,2,16,3,26,8,26
+Deondrea Lindsey,Oak Hill Academy,2024-25,Sr.,8,28.63,75,21,7,8,8,6,36,6,38,16,59
+Donnovan Williams,Oak Hill Academy,2024-25,Jr.,1,29.0,10,5,1,1,3,0,0,1,4,5,1
+Donovan Williams Jr,Oak Hill Academy,2024-25,,9,27.43,86,23,19,17,15,2,35,9,34,15,53
+Ethan Mgbako,Oak Hill Academy,2024-25,Jr.,10,25.9,125,45,24,32,20,2,24,20,49,34,31
+Hamza Zahran,Oak Hill Academy,2024-25,Sr.,3,11.0,11,2,0,3,0,1,2,0,3,2,4
+Howard Williams,Oak Hill Academy,2024-25,Jr.,10,27.5,96,33,9,19,8,6,31,12,46,27,46
+Jean Victor Ndiaye,Oak Hill Academy,2024-25,Sr.,5,9.6,9,2,0,2,1,0,7,0,1,1,12
+Jed-Ethan Nansha,Oak Hill Academy,2024-25,,1,14.0,0,0,0,0,0,0,1,0,0,0,2
+Jed-Ethan Nasha,Oak Hill Academy,2024-25,Sr.,1,6.0,0,2,0,0,0,0,0,0,0,1,0
+Kamari Sherman,Oak Hill Academy,2024-25,,2,5.5,0,0,0,0,0,0,1,0,0,0,1
+Kimario Sherman Jr,Oak Hill Academy,2024-25,,2,2.5,0,0,1,0,0,0,0,0,0,0,0
+Saxon McWilliam,Oak Hill Academy,2024-25,Jr.,6,9.33,6,1,2,1,3,0,6,1,1,1,7
+Aaron Gashaw,Orangeville Academy,2024-25,,10,12.4,22,3,4,13,3,2,13,3,8,2,21
+Darius McGlashen,Orangeville Academy,2024-25,,11,21.09,55,14,29,36,3,2,27,5,24,9,30
+EJ Horton,Orangeville Academy,2024-25,,11,23.36,107,39,24,44,16,9,31,15,38,30,34
+Goy Duac,Orangeville Academy,2024-25,,2,3.0,2,0,0,0,0,0,0,0,0,0,0
+Hamon Hailemichael,Orangeville Academy,2024-25,,4,14.5,15,9,2,5,0,3,12,0,9,6,17
+Harmon Hailemichael,Orangeville Academy,2024-25,,6,16.83,20,10,1,16,2,8,19,0,8,9,25
+Isaiah Lukusa,Orangeville Academy,2024-25,,11,24.27,70,10,12,22,7,0,27,13,27,3,34
+Jack McMahan,Orangeville Academy,2024-25,,3,20.67,11,6,4,2,0,0,5,5,5,6,5
+Jack McMahon,Orangeville Academy,2024-25,,1,11.0,5,0,3,1,0,0,1,3,3,0,2
+Lukas Jendrusiak,Orangeville Academy,2024-25,,11,22.64,67,16,22,29,6,0,22,17,23,8,25
+Max Machum,Orangeville Academy,2024-25,,1,21.0,4,0,1,4,0,0,0,2,3,0,2
+Max Maclaum,Orangeville Academy,2024-25,,1,21.0,3,0,3,3,1,0,1,0,0,0,2
+Max Macum,Orangeville Academy,2024-25,,2,17.5,6,0,3,2,0,0,1,2,5,0,1
+Noah D'Acre,Orangeville Academy,2024-25,,2,7.5,6,0,0,1,0,0,3,1,1,0,5
+Noah D'Arce,Orangeville Academy,2024-25,,4,9.5,18,0,3,2,1,0,3,3,3,0,4
+Ryder English,Orangeville Academy,2024-25,,8,8.0,28,2,2,2,0,0,8,5,5,1,9
+Sergio Corta,Orangeville Academy,2024-25,,11,16.64,34,13,11,13,9,4,34,0,18,11,54
+Tyler Bayne,Orangeville Academy,2024-25,,7,2.29,4,0,0,2,0,0,1,2,2,0,1
+Aidan Chronister,Sunrise Christian Academy,2024-25,,11,26.18,90,16,16,14,8,2,22,27,31,15,26
+Anton Blizniuk,Sunrise Christian Academy,2024-25,Jr.,3,2.0,0,0,0,0,0,0,0,0,0,0,0
+Casper Pohto,Sunrise Christian Academy,2024-25,,5,6.2,6,0,7,3,1,0,2,0,1,0,2
+Chidi Nwigwe,Sunrise Christian Academy,2024-25,Jr.,11,28.64,143,36,21,14,11,2,27,25,59,22,39
+Gallagher Placide,Sunrise Christian Academy,2024-25,Jr.,11,17.27,22,18,9,19,6,3,17,2,11,15,26
+Gavin Palacide,Sunrise Christian Academy,2024-25,,1,19.0,5,4,1,1,0,0,3,0,4,1,3
+Gavin Placide,Sunrise Christian Academy,2024-25,Jr.,10,23.5,49,25,15,14,7,2,41,2,26,14,54
+Ivan Juric,Sunrise Christian Academy,2024-25,Sr.,11,15.73,43,30,8,18,4,8,35,4,19,21,60
+Jacob Walker,Sunrise Christian Academy,2024-25,Sr.,11,29.45,100,25,45,41,17,1,34,16,41,19,41
+Noah Hill,Sunrise Christian Academy,2024-25,Jr.,11,16.27,20,15,6,11,5,5,25,0,12,8,39
+Paulino Majok,Sunrise Christian Academy,2024-25,Jr.,1,1.0,1,0,0,0,0,0,0,0,0,0,0
+Aram Soqui Urbano,Veritas Academy,2024-25,,8,26.5,72,4,7,8,9,1,20,25,31,2,20
+Aram Soqui Verrano,Veritas Academy,2024-25,,1,23.0,7,4,3,3,2,0,2,4,4,2,2
+Demari Davis,Veritas Academy,2024-25,,3,6.0,4,0,1,1,2,1,4,1,2,0,4
+Emilis Zibuba,Veritas Academy,2024-25,,2,7.5,3,0,0,3,1,0,2,1,1,0,2
+Emilis Zibuda,Veritas Academy,2024-25,,5,9.6,17,0,3,3,1,0,9,1,2,0,9
+Guerrero Hernandez J,Veritas Academy,2024-25,,5,28.0,53,12,15,9,2,4,16,4,24,9,17
+Guerrero Herndandez,Veritas Academy,2024-25,,2,32.0,29,2,7,3,3,1,6,0,9,2,9
+Gurrero Hernandez Jr,Veritas Academy,2024-25,,1,24.0,7,6,3,1,1,0,6,2,5,6,7
+Harry Sun,Veritas Academy,2024-25,,1,2.0,0,0,0,0,1,0,0,0,0,0,0
+Juan Hernandez Jr.,Veritas Academy,2024-25,,1,29.0,15,4,2,4,2,1,3,2,7,4,3
+Kofi Asare,Veritas Academy,2024-25,,9,24.33,41,23,3,12,2,8,37,0,22,13,55
+Lamarious White,Veritas Academy,2024-25,,4,23.0,35,18,4,9,4,0,13,0,14,9,21
+Lamarrious White,Veritas Academy,2024-25,,2,19.0,13,4,2,1,3,3,8,0,5,1,11
+Mohamed Bahmad,Veritas Academy,2024-25,,4,5.5,5,2,0,1,0,2,5,0,2,0,6
+Rayane Solhi,Veritas Academy,2024-25,,9,22.67,49,11,34,25,4,3,20,6,20,9,28
+Samuel Mena,Veritas Academy,2024-25,,8,12.38,7,4,3,5,3,0,11,1,4,0,18
+Travis Paleo,Veritas Academy,2024-25,,4,9.25,10,6,3,3,3,0,1,2,4,6,1
+Whitfield Ching Jr,Veritas Academy,2024-25,,9,11.0,21,8,3,5,2,3,19,4,7,4,23
+Zion Paleo,Veritas Academy,2024-25,,4,14.25,16,10,8,10,2,0,3,2,2,10,3
+Adolph County,Wasatch Academy,2024-25,,3,30.0,30,2,7,14,6,1,8,3,17,1,12
+Aly Toure,Wasatch Academy,2024-25,Sr.,11,10.27,18,13,0,11,2,6,19,0,11,6,27
+Augustine Ekwe,Wasatch Academy,2024-25,Sr.,11,17.91,36,6,4,12,4,4,27,0,27,4,43
+Austin Ouko,Wasatch Academy,2024-25,Sr.,5,3.6,3,0,0,0,1,0,4,0,0,0,5
+Austin Ouku,Wasatch Academy,2024-25,,2,1.0,0,0,0,0,0,0,0,0,0,0,0
+Giovanni Granai,Wasatch Academy,2024-25,Sr.,9,8.22,9,2,0,5,3,1,8,0,5,2,8
+Isiah Harwell,Wasatch Academy,2024-25,Sr.,11,27.18,131,42,27,32,20,8,58,24,72,27,67
+James Miller,Wasatch Academy,2024-25,Sr.,11,14.36,59,2,9,9,16,3,10,15,33,2,24
+Junior County,Wasatch Academy,2024-25,Jr.,6,31.17,57,7,27,21,10,0,27,11,32,6,31
+Katrelle Harmon,Wasatch Academy,2024-25,Jr.,11,29.73,75,43,67,43,16,3,31,11,33,32,35
+Manu Manciel,Wasatch Academy,2024-25,Jr.,2,23.5,9,5,6,2,4,1,4,2,5,4,4
+Mariano Manciel,Wasatch Academy,2024-25,,9,27.0,66,24,25,17,15,3,24,16,30,18,27
+Sage Hansen,Wasatch Academy,2024-25,Jr.,3,1.67,1,0,0,1,0,0,0,0,0,0,0
+Cameron Miles,AZ Compass Prep,2023-24,Jr.,12,26.64,94,28,46,31,25,0,23,8,39,23,27
+Christopher Cox,AZ Compass Prep,2023-24,,2,2.5,0,0,0,0,0,0,0,0,0,0,0
+Del Jones,AZ Compass Prep,2023-24,,1,26.0,10,0,4,5,1,0,3,1,5,0,3
+Eddie Cooke,AZ Compass Prep,2023-24,Jr.,2,1.0,1,0,0,0,0,0,1,1,1,0,1
+Ethan Lathan,AZ Compass Prep,2023-24,Sr.,11,8.2,6,4,3,3,5,1,11,0,3,4,17
+Imari Wooten,AZ Compass Prep,2023-24,,5,4.2,8,0,0,2,0,0,2,2,4,0,2
+Jalen White,AZ Compass Prep,2023-24,So.,1,1.0,0,0,0,0,0,0,2,0,0,0,2
+Jayce Nathaniel,AZ Compass Prep,2023-24,Sr.,12,14.73,43,9,2,6,9,3,17,3,15,4,39
+Jeremiah Fears,AZ Compass Prep,2023-24,Jr.,12,27.45,141,31,23,36,31,4,40,14,64,24,50
+Luke Bamgboye,AZ Compass Prep,2023-24,Sr.,12,19.18,46,18,5,13,7,22,35,0,22,10,72
+Moses Hipps,AZ Compass Prep,2023-24,Sr.,8,15.14,36,8,2,9,2,1,4,10,13,8,5
+Quron Elliott,AZ Compass Prep,2023-24,,1,1.0,0,0,1,0,0,0,0,0,0,0,0
+Ryan Jackson,AZ Compass Prep,2023-24,,3,1.67,1,0,0,1,0,0,0,0,0,0,1
+Sammie Yeanay,AZ Compass Prep,2023-24,Sr.,10,19.2,67,30,11,29,7,6,32,4,33,26,51
+Sammie Yeaney,AZ Compass Prep,2023-24,,2,30.0,16,11,3,5,2,1,8,1,8,7,10
+VJ Miller,AZ Compass Prep,2023-24,,10,24.4,90,28,27,15,17,2,18,12,42,19,20
+Vyctorius Miller,AZ Compass Prep,2023-24,Sr.,2,26.0,17,2,2,2,4,1,4,5,6,2,5
+Zion Wilburn,AZ Compass Prep,2023-24,Sr.,10,10.11,9,10,6,7,4,7,14,0,6,6,17
+Charlie Pugh,Brewster Academy,2023-24,Jr.,7,2.71,6,2,0,0,0,0,0,2,2,2,3
+Cole Kirouac,Brewster Academy,2023-24,Sr.,11,9.91,13,10,2,3,1,2,20,0,7,3,30
+DJ Shine,Brewster Academy,2023-24,Sr.,6,16.0,43,5,5,7,2,0,6,10,16,2,6
+Daniel Jacobsen,Brewster Academy,2023-24,Sr.,12,19.42,71,14,16,8,2,24,34,2,46,8,66
+Dwayne Aristode,Brewster Academy,2023-24,Jr.,8,28.88,66,17,15,14,2,4,32,9,30,13,48
+Elijah Crawford,Brewster Academy,2023-24,Sr.,11,25.45,119,25,58,32,8,2,36,12,50,21,46
+Jeremiah Jenkins,Brewster Academy,2023-24,Sr.,10,16.8,24,12,34,10,14,1,18,10,13,8,21
+Luke Johnson,Brewster Academy,2023-24,Jr.,6,3.33,3,0,2,3,0,0,1,0,0,0,1
+Nicolas Indrusitis,Brewster Academy,2023-24,,1,31.0,13,0,5,1,1,0,2,5,9,0,4
+Nojus Indrusitis,Brewster Academy,2023-24,,11,29.45,133,31,26,25,9,3,35,23,56,26,46
+Preston Fowler,Brewster Academy,2023-24,Jr.,10,15.7,46,4,11,3,3,4,14,10,20,4,25
+Sebastian Wilkins,Brewster Academy,2023-24,So.,12,24.33,95,31,16,24,15,6,37,10,48,25,57
+Amier Ali,CIA Bella Vista,2023-24,Sr.,12,26.58,149,63,26,23,15,5,41,32,64,45,51
+Andrew Urosevic,CIA Bella Vista,2023-24,Jr.,12,12.42,51,0,6,3,2,1,6,13,18,0,7
+David Thokbor,CIA Bella Vista,2023-24,Sr.,1,13.0,0,0,0,0,0,1,2,0,0,0,2
+David Thokbur,CIA Bella Vista,2023-24,,11,13.82,26,6,3,8,1,14,24,0,12,4,44
+Jaion Pitt,CIA Bella Vista,2023-24,Jr.,12,26.75,118,42,22,14,10,18,56,7,60,27,89
+Jordan Charles,CIA Bella Vista,2023-24,So.,1,9.0,1,2,0,0,0,0,0,0,0,0,1
+Mayom Mayom,CIA Bella Vista,2023-24,,12,7.5,18,2,2,2,0,7,7,0,3,2,11
+Miles Sadler,CIA Bella Vista,2023-24,So.,11,23.64,125,32,55,40,29,1,12,13,51,27,19
+Noah George,CIA Bella Vista,2023-24,So.,12,21.92,62,21,33,26,5,0,21,8,18,13,27
+Paul Osaruyi,CIA Bella Vista,2023-24,Fr.,12,11.67,33,7,2,4,2,7,17,4,13,3,27
+Quinn Athanassoulis,CIA Bella Vista,2023-24,Jr.,6,12.33,19,0,1,4,1,0,2,3,8,0,8
+Rokiem Green,CIA Bella Vista,2023-24,So.,8,13.88,44,5,2,6,3,0,5,10,20,3,13
+Tracey Kalonda,CIA Bella Vista,2023-24,Jr.,2,9.5,5,2,1,3,2,0,3,0,3,0,4
+Amari Allen,Img Academy,2023-24,Jr.,6,18.67,33,11,2,3,2,2,10,3,14,9,12
+Chase McCarty,Img Academy,2023-24,,12,21.91,80,13,18,10,7,3,20,11,41,12,41
+Cole Certa,Img Academy,2023-24,Sr.,12,14.91,50,11,9,5,5,3,21,13,19,6,22
+Darius Acuff,Img Academy,2023-24,Jr.,12,30.45,210,66,64,39,15,4,30,29,89,48,36
+Donovan Freeman,Img Academy,2023-24,,11,28.8,135,36,24,16,14,9,77,13,71,27,92
+Felipe Quinones,Img Academy,2023-24,So.,10,14.0,15,8,18,12,6,3,10,2,6,5,14
+Gerard O'Keefe,Img Academy,2023-24,Sr.,11,10.6,22,2,12,1,5,2,12,8,9,1,22
+Kareem Stagg,Img Academy,2023-24,Jr.,11,11.9,22,10,8,9,4,9,20,0,14,7,25
+Khani Rooths,Img Academy,2023-24,Sr.,12,25.64,78,46,23,20,8,17,37,6,34,32,56
+Oliver Rioux,Img Academy,2023-24,Sr.,3,2.33,2,0,0,0,0,2,1,0,2,0,2
+Chuck Love III,La Lumiere School,2023-24,Jr.,11,15.1,49,11,11,7,1,0,15,11,14,10,25
+Danny Murray,La Lumiere School,2023-24,Jr.,11,8.4,10,0,6,1,2,0,7,3,4,0,11
+Darius Adams,La Lumiere School,2023-24,Jr.,12,28.82,152,34,18,25,15,8,40,30,66,19,61
+Gregory Buckner,La Lumiere School,2023-24,,12,24.27,86,14,39,19,18,7,23,11,42,10,33
+Jalen Haralson,La Lumiere School,2023-24,Jr.,8,28.43,59,12,33,16,10,3,27,11,27,7,37
+Jerry Easter II,La Lumiere School,2023-24,Jr.,12,27.73,193,55,26,30,20,4,53,11,83,41,71
+Jonas Muya,La Lumiere School,2023-24,So.,11,8.6,7,2,1,4,0,4,8,0,5,0,15
+Melvin Bell Jr,La Lumiere School,2023-24,,12,19.45,52,16,7,10,11,1,22,7,26,10,39
+Steve Solano,La Lumiere School,2023-24,Sr.,11,20.2,58,47,4,13,4,12,57,0,29,30,77
+Adrian Shackleton,Legacy Early College,2023-24,,12,20.25,71,22,24,23,12,1,29,5,27,17,36
+Cole Hansen,Legacy Early College,2023-24,,12,25.0,94,20,24,15,10,0,13,15,36,16,22
+Deston Christian,Legacy Early College,2023-24,,12,27.42,104,31,25,16,4,2,46,8,60,15,68
+Gabe Grant,Legacy Early College,2023-24,,12,8.25,11,4,1,3,1,4,7,0,6,1,21
+JJ Rembert,Legacy Early College,2023-24,,8,18.5,28,17,27,14,1,0,16,2,10,10,18
+Jordan King,Legacy Early College,2023-24,,3,1.33,1,0,0,0,1,0,0,0,0,0,0
+Kyelin King,Legacy Early College,2023-24,,12,19.5,86,23,8,10,7,3,24,5,34,13,39
+Mosely,Legacy Early College,2023-24,,1,3.0,0,0,0,0,0,0,0,0,0,0,1
+Mosley,Legacy Early College,2023-24,,1,1.0,0,0,0,0,1,0,0,0,0,0,0
+TJ Copeland,Legacy Early College,2023-24,,12,23.0,103,57,12,14,2,9,33,9,50,36,52
+Travelle Bryson,Legacy Early College,2023-24,,12,25.42,113,7,17,16,4,3,34,25,49,5,40
+Zion McGee,Legacy Early College,2023-24,,3,1.33,2,0,0,0,0,0,0,0,0,0,0
+Andre Igoudala,Link Academy,2023-24,,12,7.17,19,0,4,4,8,4,8,4,9,0,12
+Brandon Benjamin,Link Academy,2023-24,Sr.,11,12.82,39,12,3,7,3,5,22,1,31,7,48
+Jalen Shelley,Link Academy,2023-24,Sr.,12,21.58,81,23,12,18,11,12,39,11,34,17,54
+James Brown,Link Academy,2023-24,Sr.,12,17.0,55,15,7,17,5,14,27,2,25,12,46
+Jasper Johnson,Link Academy,2023-24,Jr.,12,21.33,122,11,15,12,16,1,20,26,54,10,29
+Jaxson Ford,Link Academy,2023-24,,8,6.88,10,2,1,6,5,2,17,0,3,2,25
+Kenyon Demuynck,Link Academy,2023-24,,3,7.0,6,2,0,2,1,0,0,0,4,1,1
+Labaron Philon,Link Academy,2023-24,Sr.,12,23.17,97,24,51,17,27,1,22,15,52,21,27
+TJ Stuttley,Link Academy,2023-24,Jr.,12,10.33,22,4,11,3,6,0,8,2,4,1,18
+TO Barrett,Link Academy,2023-24,Sr.,12,15.33,46,18,17,10,11,2,17,3,21,6,26
+Tanner Baird,Link Academy,2023-24,Jr.,3,3.33,2,0,1,2,1,0,0,0,1,0,1
+Tre Johnson,Link Academy,2023-24,Sr.,12,25.0,165,17,41,14,18,0,39,29,75,15,44
+Alier Maluk,Long Island Lutheran,2023-24,Jr.,12,18.75,56,12,8,12,6,26,27,8,24,6,46
+Ben Michaels,Long Island Lutheran,2023-24,Sr.,11,15.36,36,10,7,7,8,4,12,11,22,8,28
+Dylan Mingo,Long Island Lutheran,2023-24,So.,5,5.4,9,6,4,2,0,0,2,0,3,5,4
+Godswill Erheriene,Long Island Lutheran,2023-24,Sr.,2,22.5,7,5,1,0,0,0,6,0,6,1,11
+Jacob Ross,Long Island Lutheran,2023-24,Jr.,12,14.33,33,13,17,10,3,1,33,0,20,6,52
+Kayden Mingo,Long Island Lutheran,2023-24,Jr.,12,24.92,119,36,48,16,14,3,47,24,64,30,57
+Kiyan Anthony,Long Island Lutheran,2023-24,Jr.,12,17.58,80,32,27,12,8,1,12,13,30,25,18
+Michaels,Long Island Lutheran,2023-24,,1,4.0,2,0,0,0,0,0,1,0,0,0,1
+Nigel James,Long Island Lutheran,2023-24,Jr.,12,25.08,109,9,51,27,16,1,29,18,59,7,31
+Tajae Jones,Long Island Lutheran,2023-24,Sr.,12,14.25,55,21,13,17,3,9,38,6,25,13,55
+VJ Edgecombe,Long Island Lutheran,2023-24,Sr.,12,28.0,167,23,43,14,32,9,48,21,74,19,61
+Ace Flagg,Montverde Academy,2023-24,Jr.,10,4.78,9,6,1,5,1,0,4,0,7,4,6
+Asa Newell,Montverde Academy,2023-24,Sr.,11,19.3,83,18,7,13,2,9,45,7,58,12,68
+Caleb Gaskins,Montverde Academy,2023-24,So.,11,6.6,15,4,5,2,0,4,11,0,10,3,15
+Cooper Flagg,Montverde Academy,2023-24,Sr.,12,26.45,127,39,44,14,19,23,59,8,67,30,88
+Curtis Givens,Montverde Academy,2023-24,Sr.,12,21.91,61,9,41,11,18,3,16,13,27,6,17
+Derik Queen,Montverde Academy,2023-24,Sr.,12,21.09,126,49,28,16,9,13,69,0,77,42,104
+Dhani Miller,Montverde Academy,2023-24,So.,9,5.5,16,4,7,2,6,0,5,2,3,2,7
+Gabe Nesmith,Montverde Academy,2023-24,Fr.,5,1.6,2,0,2,1,0,0,3,0,1,0,4
+Kayden Allen,Montverde Academy,2023-24,So.,10,9.78,36,4,8,8,2,0,10,3,17,3,17
+Liam McNeeley,Montverde Academy,2023-24,,12,23.18,100,23,33,9,16,6,30,28,50,19,36
+Lucas Lima,Montverde Academy,2023-24,Sr.,8,3.29,6,0,0,0,0,0,1,1,3,0,2
+Robert Wright,Montverde Academy,2023-24,,12,25.09,111,30,85,20,17,0,31,9,54,24,42
+Alexander Doerger,Oak Hill Academy,2023-24,Sr.,4,2.0,1,0,1,2,0,0,2,0,0,0,3
+Christia Anderson Jr,Oak Hill Academy,2023-24,,12,31.55,144,63,55,31,22,6,30,28,75,51,43
+Deondrea Lindsey,Oak Hill Academy,2023-24,Jr.,12,28.91,72,33,3,14,5,5,35,4,44,26,66
+Elton James Jr,Oak Hill Academy,2023-24,,6,3.0,1,0,1,1,0,0,1,0,0,0,1
+Francis Chukwudebelu,Oak Hill Academy,2023-24,,10,19.44,28,14,8,11,4,5,29,1,10,11,46
+Hamza Zahran,Oak Hill Academy,2023-24,Jr.,7,14.57,21,0,4,4,2,1,14,3,7,0,18
+James Vinson IV,Oak Hill Academy,2023-24,Sr.,12,14.45,46,8,4,10,10,16,22,7,21,5,32
+Kaden Magwood,Oak Hill Academy,2023-24,Jr.,10,29.22,128,31,25,33,12,1,29,25,58,25,30
+Keary,Oak Hill Academy,2023-24,,2,1.0,0,0,0,0,0,0,0,0,0,0,0
+Lucai Anderson,Oak Hill Academy,2023-24,Fr.,3,2.0,2,0,0,0,0,0,0,2,2,0,0
+Martez Harris,Oak Hill Academy,2023-24,Jr.,7,5.43,11,9,3,0,1,2,6,2,5,1,7
+Micah Robinson,Oak Hill Academy,2023-24,Sr.,12,30.82,111,67,32,18,11,1,39,15,55,58,51
+Saxon McWilliam,Oak Hill Academy,2023-24,Jr.,3,1.67,2,0,1,1,0,0,1,0,2,0,1
+Amari Upshaw,Orangeville Academy,2023-24,,5,9.4,7,0,2,4,0,0,2,2,3,0,5
+Atok Makeur,Orangeville Academy,2023-24,,9,20.89,50,9,31,24,11,2,19,5,15,7,23
+Demetrius Woodard,Orangeville Academy,2023-24,,1,2.0,0,0,0,0,0,0,0,0,0,0,0
+Elijah Duval,Orangeville Academy,2023-24,,6,23.5,70,24,28,24,8,2,14,12,38,15,20
+Jack McMahan,Orangeville Academy,2023-24,,12,19.67,75,7,11,12,5,0,11,28,35,5,18
+Johan Munch,Orangeville Academy,2023-24,,12,24.92,56,17,31,29,5,17,48,3,25,12,71
+Joshua Ibukunoluwa,Orangeville Academy,2023-24,,6,25.33,51,14,11,13,6,3,29,0,28,12,45
+Josiah Sutton,Orangeville Academy,2023-24,,6,21.0,26,7,11,10,2,0,16,1,12,1,17
+Kiernan Mullen,Orangeville Academy,2023-24,,5,12.8,16,1,3,12,1,2,7,2,5,1,11
+Owen Kenney,Orangeville Academy,2023-24,,11,20.73,69,6,12,10,3,2,28,23,29,4,33
+TJ St. Louis,Orangeville Academy,2023-24,,9,5.11,8,0,3,2,0,6,7,0,3,0,8
+Torian Lee,Orangeville Academy,2023-24,,9,16.44,34,3,18,18,4,0,10,10,16,2,11
+Xavier McLean,Orangeville Academy,2023-24,,12,17.75,82,16,18,24,4,8,34,18,33,12,39
+Yann Kouakou-Aphely,Orangeville Academy,2023-24,,4,7.5,1,0,2,1,1,0,0,0,1,0,2
+Ylan Balde,Orangeville Academy,2023-24,,2,1.0,1,0,0,0,0,0,1,0,0,0,1
+Aahn Bhakta,Sunrise Christian Academy,2023-24,Sr.,3,1.67,2,0,0,1,0,0,0,1,1,0,0
+Caleb Williams,Sunrise Christian Academy,2023-24,Jr.,12,26.82,109,17,21,33,17,1,26,12,48,15,33
+David Castillo,Sunrise Christian Academy,2023-24,Sr.,10,27.0,102,33,18,18,7,1,26,24,38,32,32
+Elijah Elliot,Sunrise Christian Academy,2023-24,,4,28.75,15,12,11,5,9,0,5,1,5,10,8
+Franck Belibi Jr,Sunrise Christian Academy,2023-24,,9,15.38,20,12,5,5,4,1,14,0,6,10,24
+Jeremiah Green,Sunrise Christian Academy,2023-24,Jr.,10,27.44,97,21,43,24,9,1,22,7,44,16,28
+Kany Tchanda,Sunrise Christian Academy,2023-24,Sr.,12,23.09,60,22,8,26,7,11,47,5,39,15,61
+Kristupas,Sunrise Christian Academy,2023-24,,2,14.0,7,2,1,2,1,0,1,1,2,1,4
+Logan Gutches,Sunrise Christian Academy,2023-24,So.,2,1.0,0,2,0,0,0,0,0,0,0,1,0
+Mikkaa Muurinen,Sunrise Christian Academy,2023-24,,12,9.64,29,10,3,5,2,5,19,5,11,6,24
+Samuel Fabian,Sunrise Christian Academy,2023-24,Sr.,2,2.5,1,0,1,0,0,0,0,0,0,0,1
+Simm-Marten Saadi,Sunrise Christian Academy,2023-24,,3,11.33,12,2,2,3,1,0,2,1,2,2,6
+Spencer Ahrens,Sunrise Christian Academy,2023-24,Sr.,12,27.45,118,35,15,21,7,14,47,10,56,22,84
+Traore,Sunrise Christian Academy,2023-24,,1,1.0,0,0,0,0,0,0,0,0,0,0,0
+Andrew Nagy,Veritas Academy,2023-24,,12,28.17,116,22,14,26,17,9,54,13,57,16,83
+Andy Gemao,Veritas Academy,2023-24,,5,12.6,21,1,10,4,4,0,8,2,10,0,10
+Aram Soqui Urbano,Veritas Academy,2023-24,,12,25.58,116,21,22,16,6,2,26,27,39,16,30
+C Maldonado-Donais,Veritas Academy,2023-24,,9,5.89,6,0,2,3,2,1,5,1,2,0,9
+Demari Davis,Veritas Academy,2023-24,,7,5.0,12,0,0,2,0,0,5,5,6,0,5
+Elias Jafet Valencia,Veritas Academy,2023-24,,9,16.0,21,8,9,9,4,1,9,3,11,4,13
+Iker Martinez,Veritas Academy,2023-24,,3,3.33,1,0,0,0,0,0,1,0,1,0,1
+Kam'Ron Williams,Veritas Academy,2023-24,,12,8.92,34,6,16,15,6,0,5,4,11,4,6
+Kuai Alier Deng,Veritas Academy,2023-24,,10,10.4,45,18,7,16,5,1,22,2,25,10,29
+Pablo Soumare,Veritas Academy,2023-24,,12,24.5,48,42,14,23,13,8,42,1,21,25,68
+Samuel Mena,Veritas Academy,2023-24,,12,13.33,22,4,6,9,5,2,9,3,7,2,17
+Victor Avila,Veritas Academy,2023-24,,1,1.0,1,0,0,0,0,0,0,0,0,0,0
+Zion Paleo,Veritas Academy,2023-24,,12,26.83,127,48,51,38,13,2,27,21,50,39,30
+Augustin Ekwe,Wasatch Academy,2023-24,,12,21.5,48,7,10,10,9,21,33,0,33,5,58
+Bhan Buom,Wasatch Academy,2023-24,,4,28.5,23,11,4,11,2,1,6,2,8,8,8
+Bhan Buon,Wasatch Academy,2023-24,Sr.,6,20.67,31,13,15,6,7,2,17,8,14,12,19
+Chris Nwuli,Wasatch Academy,2023-24,,10,23.5,69,39,23,23,5,7,32,4,32,21,41
+Diego Cabeiros,Wasatch Academy,2023-24,Fr.,2,0.5,1,0,0,0,0,0,0,0,0,0,0
+Fischer Brown,Wasatch Academy,2023-24,Sr.,12,26.17,106,15,18,16,13,6,39,31,49,14,43
+Isiah Harwell,Wasatch Academy,2023-24,Jr.,6,29.5,78,25,18,12,6,5,32,12,33,19,38
+John Mobley Jr,Wasatch Academy,2023-24,,12,30.75,170,70,60,32,18,1,24,31,73,62,28
+Malick Diallo,Wasatch Academy,2023-24,Sr.,2,7.5,2,0,0,0,0,0,1,0,1,0,2
+Manu Manciel,Wasatch Academy,2023-24,,8,16.63,22,8,2,4,6,1,11,3,6,7,15
+Taj Degourville,Wasatch Academy,2023-24,,4,27.0,29,8,14,11,4,0,19,7,11,6,21
+Tony Nwuli,Wasatch Academy,2023-24,Sr.,8,9.0,7,9,1,5,2,0,10,0,2,5,14
+Jamari Phillips,AZ Compass Prep,2022-23,,5,12.4,33,6,6,6,7,0,5,6,11,4,6
+Jordan Ross,AZ Compass Prep,2022-23,Sr.,10,20.0,46,23,31,16,12,5,29,7,26,14,35
+Marcus Allen,AZ Compass Prep,2022-23,Jr.,10,19.5,42,21,9,11,6,5,21,3,17,14,38
+Mookie Cook,AZ Compass Prep,2022-23,Sr.,8,19.25,52,8,20,12,9,2,19,4,25,6,29
+Pharaoh Compton,AZ Compass Prep,2022-23,Jr.,10,11.6,25,13,3,9,7,7,15,0,19,9,26
+Rayvon Griffith,AZ Compass Prep,2022-23,Sr.,10,14.1,52,8,5,12,6,4,20,4,18,6,29
+Terrence Hill Jr,AZ Compass Prep,2022-23,,9,9.56,26,10,18,8,4,1,7,3,7,9,9
+Trent Pierce,AZ Compass Prep,2022-23,Sr.,10,10.7,39,6,4,4,10,7,15,8,16,2,29
+Tru Washington,AZ Compass Prep,2022-23,Sr.,10,19.0,78,39,14,14,13,3,26,4,24,27,42
+Vincent Delano,AZ Compass Prep,2022-23,Sr.,9,7.89,24,4,5,6,5,1,3,4,7,4,7
+Vyctorius Miller,AZ Compass Prep,2022-23,Jr.,9,17.56,59,13,20,13,9,4,14,5,17,9,19
+Zayden High,AZ Compass Prep,2022-23,Sr.,8,17.63,46,24,7,11,3,7,23,2,21,13,42
+Camren Fleming,Bishop Walsh School,2022-23,,11,15.45,37,11,4,7,2,2,15,1,14,7,24
+Emmanuel Okitondo,Bishop Walsh School,2022-23,,12,29.33,139,27,16,13,8,6,51,7,50,22,80
+Israel Bosenge,Bishop Walsh School,2022-23,,11,11.64,28,9,6,13,9,1,18,1,7,8,31
+Jasiah Cannady,Bishop Walsh School,2022-23,,5,26.6,41,12,12,10,4,0,9,3,13,10,10
+Josiah Cannady,Bishop Walsh School,2022-23,,2,25.0,10,11,4,1,0,0,1,2,3,9,1
+Luis Botelho,Bishop Walsh School,2022-23,,1,1.0,0,0,0,1,0,0,0,0,0,0,0
+Matthew Selmon,Bishop Walsh School,2022-23,,8,6.88,8,4,5,4,2,0,1,0,1,1,3
+Mike Williams III,Bishop Walsh School,2022-23,,12,29.75,182,61,25,39,36,4,41,16,59,41,52
+Mikkel Tyne,Bishop Walsh School,2022-23,,12,27.0,94,24,25,26,14,0,20,19,36,17,24
+Ralph Akuta,Bishop Walsh School,2022-23,,9,6.89,6,0,0,2,0,6,4,0,2,0,8
+Raphael Akuta,Bishop Walsh School,2022-23,,3,8.33,5,2,0,2,0,1,2,0,1,0,5
+Savon Sutton,Bishop Walsh School,2022-23,,5,23.4,29,7,13,15,5,1,11,1,6,6,18
+Soloman Mustafa-Reid,Bishop Walsh School,2022-23,,8,7.13,11,3,2,4,1,2,4,0,4,2,9
+Solomon Mustafa-Reid,Bishop Walsh School,2022-23,,2,11.5,2,2,0,0,1,0,2,0,0,1,4
+Vilius Slanina,Bishop Walsh School,2022-23,,11,6.0,16,3,5,5,1,0,3,4,5,2,5
+Amari Allen,Img Academy,2022-23,So.,8,10.88,20,3,5,3,6,2,10,3,10,3,15
+Amier Ali,Img Academy,2022-23,Jr.,11,19.64,67,17,27,17,7,1,29,9,24,9,37
+Blue Cain,Img Academy,2022-23,Sr.,11,23.82,102,42,29,17,23,5,30,17,58,35,45
+Bryson Tucker,Img Academy,2022-23,Jr.,4,30.75,66,16,7,6,4,1,13,7,23,14,19
+Feli Quinones-Garcia,Img Academy,2022-23,,7,5.43,5,2,5,1,1,1,4,1,4,1,5
+Ja'Mier Jones,Img Academy,2022-23,,8,12.63,35,16,4,5,4,1,10,4,17,9,15
+Jacoi Hutchinson,Img Academy,2022-23,Sr.,10,25.0,73,21,45,17,8,0,37,4,32,15,45
+Jamie Kaiser Jr,Img Academy,2022-23,Sr.,3,24.0,31,3,2,3,1,0,14,7,11,2,20
+Jayden Hastings,Img Academy,2022-23,Sr.,11,17.18,30,23,5,10,8,17,17,0,15,14,36
+"Jr,Jamie Kaiser",Img Academy,2022-23,,6,26.83,72,12,9,4,5,0,17,5,27,11,28
+Khani Rooths,Img Academy,2022-23,Jr.,11,25.64,73,41,19,19,10,15,34,4,31,26,47
+Danny Murray,La Lumiere School,2022-23,So.,12,18.33,27,2,14,7,5,0,8,4,6,0,11
+Gus Yalden,La Lumiere School,2022-23,Sr.,12,27.33,126,40,15,32,5,5,45,10,67,25,67
+Hampton Dauparas,La Lumiere School,2022-23,Sr.,4,8.0,5,4,0,0,0,0,3,0,2,1,6
+Isaiah Henderson,La Lumiere School,2022-23,,6,10.83,15,2,0,2,2,0,3,5,6,1,3
+Kaleb Glenn,La Lumiere School,2022-23,Sr.,12,31.0,118,36,20,30,9,16,86,15,54,32,98
+Trenton Walters,La Lumiere School,2022-23,Sr.,12,31.25,87,35,31,38,21,3,29,16,36,29,33
+Tyler Bailey,La Lumiere School,2022-23,Jr.,7,26.0,59,20,15,18,3,0,11,13,27,18,16
+Zaide Lowery,La Lumiere School,2022-23,Sr.,12,30.58,105,36,31,36,24,7,42,24,52,25,49
+Abijah Franklin,Legacy Early College,2022-23,,3,2.33,4,0,1,1,0,1,0,0,0,0,0
+Cameron Thomas,Legacy Early College,2022-23,,1,5.0,0,0,0,0,1,0,1,0,0,0,1
+Chad Cook,Legacy Early College,2022-23,,2,3.0,2,0,0,0,0,0,1,0,1,0,1
+Coen Carr,Legacy Early College,2022-23,,12,28.17,86,46,21,14,13,12,52,7,54,30,68
+Daniel Jacobsen,Legacy Early College,2022-23,,11,15.55,30,8,4,6,0,13,20,7,21,4,29
+Elijah Crawford,Legacy Early College,2022-23,,12,24.17,133,27,31,25,19,2,32,4,55,17,41
+Hayden Assemian,Legacy Early College,2022-23,,10,12.9,24,19,4,13,1,7,17,0,18,9,26
+Jorden King,Legacy Early College,2022-23,,1,1.0,1,0,0,0,0,0,0,0,0,0,0
+Jordyn Kee,Legacy Early College,2022-23,,12,18.25,66,18,10,20,10,0,17,16,30,10,19
+Jude Wilkins,Legacy Early College,2022-23,,2,2.5,1,0,2,1,0,0,0,1,1,0,0
+Khalil Arnold,Legacy Early College,2022-23,,9,18.56,62,11,9,17,5,1,17,8,22,9,20
+Kristian Hodges,Legacy Early College,2022-23,,11,10.09,15,10,7,8,0,1,15,2,8,6,20
+Malachi Brown,Legacy Early College,2022-23,,12,19.83,75,28,36,29,13,0,15,10,34,20,26
+Tyler Ringgold,Legacy Early College,2022-23,,10,18.5,61,29,7,19,6,10,21,5,21,18,28
+Tyler Ringold,Legacy Early College,2022-23,,2,23.5,21,4,1,6,1,1,8,0,8,2,18
+Amdy Ndiate,Long Island Lutheran,2022-23,Sr.,3,19.33,16,11,0,6,3,2,16,1,9,7,24
+Amdy Ndiaye,Long Island Lutheran,2022-23,,9,17.56,46,17,9,20,11,7,34,4,28,15,50
+Ben Michaels,Long Island Lutheran,2022-23,Jr.,12,11.5,27,2,7,8,5,5,13,4,12,2,24
+Dylan Mingo,Long Island Lutheran,2022-23,Fr.,6,2.83,6,3,0,1,2,0,1,0,2,1,1
+Godswill Eheriene,Long Island Lutheran,2022-23,Jr.,1,20.0,3,4,0,1,0,0,1,0,3,3,4
+Godswill Erheriene,Long Island Lutheran,2022-23,,5,19.4,28,6,0,1,0,6,19,0,17,3,28
+Godswill Etherene,Long Island Lutheran,2022-23,,6,18.33,23,13,4,9,2,5,13,0,8,7,22
+Jacob Ross,Long Island Lutheran,2022-23,So.,12,11.0,29,12,12,6,8,1,21,0,11,2,27
+Jayden Reid,Long Island Lutheran,2022-23,Sr.,12,29.0,133,46,73,39,22,1,28,13,60,38,37
+Jayden Ross,Long Island Lutheran,2022-23,Sr.,12,25.5,116,26,21,14,23,7,42,22,47,19,56
+Kayden Mingo,Long Island Lutheran,2022-23,So.,12,13.75,55,3,22,10,9,0,28,8,25,1,35
+Keenan Emmanuel,Long Island Lutheran,2022-23,Sr.,5,6.2,14,1,1,0,1,0,1,1,2,0,2
+Preston Appel,Long Island Lutheran,2022-23,Jr.,4,1.75,2,0,2,0,0,0,0,0,0,0,0
+VJ Edgecombe,Long Island Lutheran,2022-23,Jr.,12,27.83,155,47,30,22,25,16,40,22,75,36,64
+Ace Flagg,Montverde Academy,2022-23,So.,5,3.0,5,0,2,1,0,0,3,0,1,0,4
+Asa Newell,Montverde Academy,2022-23,Jr.,11,12.27,49,26,12,4,1,9,16,4,22,18,28
+Bryce Heard,Montverde Academy,2022-23,So.,3,4.0,7,4,1,0,0,0,5,3,5,4,5
+Chris Johnson,Montverde Academy,2022-23,Sr.,11,19.55,59,18,30,22,9,1,26,10,20,12,30
+Cooper Flagg,Montverde Academy,2022-23,So.,11,22.45,88,18,33,19,23,25,46,6,43,14,65
+Curtis Givens,Montverde Academy,2022-23,Jr.,10,15.5,31,6,13,15,7,1,12,2,12,4,15
+Derik Queen,Montverde Academy,2022-23,Jr.,11,17.09,75,31,21,16,16,6,43,0,41,17,64
+Dhani Miller,Montverde Academy,2022-23,Fr.,5,2.6,5,4,1,1,3,0,1,0,2,3,2
+Dravyn Gibbs-Lawhorn,Montverde Academy,2022-23,Sr.,1,7.0,5,0,0,0,0,0,0,0,0,0,0
+Jackson Cook,Montverde Academy,2022-23,Sr.,5,2.2,2,0,0,2,0,0,1,0,1,0,1
+Kwame Evans,Montverde Academy,2022-23,Sr.,11,22.27,91,21,20,16,13,6,29,11,41,18,55
+Lawhorn Dravyn-Gibbs,Montverde Academy,2022-23,,5,8.0,16,0,3,4,2,0,4,7,7,0,4
+Liam McNeeley,Montverde Academy,2022-23,,11,22.45,97,42,22,10,11,2,33,27,47,35,46
+Marvel Allen,Montverde Academy,2022-23,Sr.,6,10.17,14,4,8,2,2,0,9,0,3,2,12
+Sean Stewart,Montverde Academy,2022-23,Sr.,11,17.18,69,31,13,18,5,14,37,0,30,9,63
+AJ Swinton,Oak Hill Academy,2022-23,,4,17.25,13,8,2,3,2,1,10,0,3,7,13
+Bronson Schmidt-Uili,Oak Hill Academy,2022-23,Jr.,11,12.45,15,11,3,8,3,1,18,0,7,5,27
+Dame Salane,Oak Hill Academy,2022-23,Jr.,1,1.0,0,0,0,0,0,0,0,0,0,0,0
+Dante Russo-Nance,Oak Hill Academy,2022-23,,4,28.75,25,2,15,10,3,0,16,4,9,0,21
+Donte Russo-Nance,Oak Hill Academy,2022-23,,8,27.13,71,7,20,14,13,2,24,11,25,6,29
+Drayton Jones,Oak Hill Academy,2022-23,Sr.,12,19.33,47,32,9,25,2,16,23,6,24,24,46
+Elijah Mitchell,Oak Hill Academy,2022-23,Sr.,7,11.0,23,4,3,3,1,3,5,11,12,4,7
+Jamie Vinson IV,Oak Hill Academy,2022-23,Jr.,8,5.88,15,3,1,2,0,2,5,1,12,3,11
+Jeremiah Whitmore,Oak Hill Academy,2022-23,Sr.,11,9.36,36,17,3,9,3,0,6,2,14,12,15
+Josh Holloway,Oak Hill Academy,2022-23,Jr.,12,23.0,145,21,38,48,22,1,30,15,54,14,43
+Kaden Magwood,Oak Hill Academy,2022-23,So.,11,13.09,52,17,11,17,10,1,28,7,23,15,28
+Marcus McDonald,Oak Hill Academy,2022-23,So.,2,1.5,0,2,0,0,0,0,1,0,0,1,1
+Micah Robinson,Oak Hill Academy,2022-23,Jr.,12,29.5,107,23,21,34,8,3,41,13,51,20,61
+Nic Book,Oak Hill Academy,2022-23,Jr.,5,5.6,5,0,1,2,0,1,5,1,1,0,6
+Tautoko Wynyard,Oak Hill Academy,2022-23,,3,2.67,0,1,1,0,0,1,0,0,0,0,0
+Zion Pipkin,Oak Hill Academy,2022-23,Jr.,5,25.8,39,3,16,8,4,1,8,5,13,3,11
+AAhn Bhakata,Sunrise Christian Academy,2022-23,,1,2.0,1,0,0,0,0,0,0,0,0,0,0
+Aahn Bhakta,Sunrise Christian Academy,2022-23,Jr.,1,2.0,1,0,0,0,0,0,0,0,0,0,0
+Almar Atlason,Sunrise Christian Academy,2022-23,Sr.,10,12.1,27,6,1,4,3,2,9,8,12,4,14
+Jamisen Young,Sunrise Christian Academy,2022-23,Sr.,3,1.67,1,2,1,2,0,0,0,0,0,1,1
+Joe Zhang,Sunrise Christian Academy,2022-23,Sr.,7,3.43,1,2,0,1,1,0,3,0,0,1,4
+John Bol,Sunrise Christian Academy,2022-23,Sr.,9,19.67,32,15,4,10,1,25,30,0,22,5,48
+Layden Blocker,Sunrise Christian Academy,2022-23,Sr.,10,25.8,77,49,30,19,17,0,19,4,36,32,31
+Matas Buzelis,Sunrise Christian Academy,2022-23,Sr.,10,29.1,106,38,16,28,15,18,47,16,53,32,60
+Mikel Brown,Sunrise Christian Academy,2022-23,So.,8,19.25,60,15,27,17,8,0,15,7,22,15,15
+Miro Little,Sunrise Christian Academy,2022-23,Sr.,10,26.5,65,10,35,24,8,2,41,14,31,6,46
+Mykolaas Ivanausakas,Sunrise Christian Academy,2022-23,,1,3.0,0,2,0,1,0,0,2,0,0,0,2
+Mykolas Ivanauskas,Sunrise Christian Academy,2022-23,Sr.,2,3.5,1,2,0,3,0,0,4,0,1,0,5
+Scotty Middleton,Sunrise Christian Academy,2022-23,Sr.,9,26.22,78,9,23,12,5,2,18,13,42,8,33
+Vincas Buzelis,Sunrise Christian Academy,2022-23,So.,7,7.86,7,4,1,4,4,0,9,2,3,2,12
+C-Bo Newton,Wasatch Academy,2022-23,,1,21.0,2,0,1,2,1,0,1,0,1,0,1
+Chilaydrien Newton,Wasatch Academy,2022-23,Sr.,10,17.8,40,16,18,16,5,0,14,3,14,9,18
+Collin Murray-Boyles,Wasatch Academy,2022-23,Sr.,12,23.25,105,42,25,21,12,21,73,6,73,28,105
+Dustin Farrow,Wasatch Academy,2022-23,Sr.,1,2.0,0,0,0,0,0,0,0,0,0,0,0
+Isaiah Harwell,Wasatch Academy,2022-23,,1,18.0,7,6,0,1,1,0,0,1,3,5,1
+Isiah Harwell,Wasatch Academy,2022-23,So.,11,26.0,101,16,24,23,12,6,22,15,35,12,34
+Jeremiah Johnson,Wasatch Academy,2022-23,Jr.,12,27.67,95,45,36,20,8,2,29,14,41,31,38
+Jerry Huang,Wasatch Academy,2022-23,Sr.,12,6.58,9,2,7,10,2,0,1,0,0,1,2
+Malick Diallo,Wasatch Academy,2022-23,Jr.,12,12.42,36,5,7,14,3,12,38,0,20,3,65
+Osiris Grady,Wasatch Academy,2022-23,Sr.,12,20.92,50,29,6,10,2,9,41,0,25,16,47
+RJ Jones,Wasatch Academy,2022-23,Sr.,12,28.58,119,24,62,37,16,0,28,29,48,18,33
+Yassine Ahallal,Wasatch Academy,2022-23,Jr.,1,2.0,0,0,0,0,0,0,0,0,0,0,0
+Daniel Dormu,Bishop Walsh School,2021-22,,10,22.7,51,8,17,18,16,1,22,5,15,7,29
+Isaac Temilola,Bishop Walsh School,2021-22,,6,9.5,11,8,0,5,0,8,8,0,8,4,14
+Jason Rivera,Bishop Walsh School,2021-22,,7,25.57,69,27,17,19,27,4,31,4,27,20,48
+Maor Nekrashevich,Bishop Walsh School,2021-22,,5,17.2,11,4,1,4,1,3,8,3,6,4,11
+Mike Williams,Bishop Walsh School,2021-22,,6,29.67,77,18,17,20,7,2,24,6,28,14,31
+Mikey Allen,Bishop Walsh School,2021-22,,10,17.8,37,0,5,7,7,0,8,11,12,0,12
+Myles Hosten,Bishop Walsh School,2021-22,,1,2.0,0,0,0,0,0,1,1,0,0,0,1
+TJ Robinson,Bishop Walsh School,2021-22,,10,20.2,105,36,12,22,7,1,12,10,33,26,15
+Tailon Manson,Bishop Walsh School,2021-22,,6,5.67,8,1,0,1,0,2,1,1,2,0,2
+Travis Roberts,Bishop Walsh School,2021-22,,10,26.6,113,8,14,14,9,2,34,27,47,6,44
+Vilius Slanina,Bishop Walsh School,2021-22,,9,8.11,14,1,2,3,2,0,9,3,7,1,11
+William Patterson,Bishop Walsh School,2021-22,,7,17.0,28,4,2,8,1,7,13,0,8,2,20
+Anthony Gilkes,Img Academy,2021-22,,4,5.25,4,3,1,1,0,0,0,0,2,2,0
+Eric Dailey,Img Academy,2021-22,,10,26.2,94,22,18,17,9,7,38,9,35,15,53
+Jacoi Hutchinson,Img Academy,2021-22,,10,17.9,29,4,21,19,4,2,17,2,12,3,22
+Jaden Bradley,Img Academy,2021-22,,8,25.5,58,24,40,18,9,1,18,3,28,20,28
+Jarace Walker,Img Academy,2021-22,,10,28.1,97,46,35,19,11,22,58,4,64,35,82
+Jett Howard,Img Academy,2021-22,,7,23.29,60,24,10,9,5,4,13,16,30,19,20
+Keyontae George,Img Academy,2021-22,,10,28.2,123,35,12,16,7,2,37,22,60,27,47
+Michael Moore,Img Academy,2021-22,,8,6.38,5,2,3,3,2,11,5,0,3,1,9
+Noah Batchelor,Img Academy,2021-22,,10,19.8,52,6,9,3,6,3,20,20,26,5,21
+Aden Holloway,La Lumiere School,2021-22,,10,24.7,88,33,15,10,9,0,32,23,52,29,37
+C Humphrey-Rembert,La Lumiere School,2021-22,,8,6.38,6,6,1,2,1,2,5,0,2,6,10
+Chisom Okpara,La Lumiere School,2021-22,,10,22.9,72,23,18,22,11,3,50,1,32,18,62
+Hampton Dauparas,La Lumiere School,2021-22,,2,2.0,1,0,0,0,0,0,0,0,1,0,0
+J.J Starling,La Lumiere School,2021-22,,10,29.1,133,29,17,21,11,2,38,18,57,22,47
+Jeremy Fears,La Lumiere School,2021-22,,10,28.0,93,27,41,26,19,5,43,3,30,22,52
+Kebba Nije,La Lumiere School,2021-22,,10,19.3,44,11,5,10,6,1,30,0,22,8,48
+Ryan Mabrey,La Lumiere School,2021-22,,7,23.14,60,6,11,9,4,0,12,13,25,5,17
+Taj Manning,La Lumiere School,2021-22,,10,18.4,50,6,5,9,9,4,23,5,28,3,37
+Aaron Hall,Legacy Early College,2021-22,,10,13.6,30,6,6,12,4,2,18,0,17,3,31
+Bryce Hawkins,Legacy Early College,2021-22,,4,22.5,27,9,13,10,5,0,14,3,6,9,14
+Chase Clemmons,Legacy Early College,2021-22,,4,12.5,13,2,5,12,3,0,0,1,1,0,0
+Coen Carr,Legacy Early College,2021-22,,10,28.2,96,50,6,14,8,18,25,5,50,36,53
+Jeremiah Sims,Legacy Early College,2021-22,,1,1.0,0,0,0,0,0,0,0,0,0,0,0
+Khali Horton,Legacy Early College,2021-22,,3,12.0,19,4,2,2,1,0,8,1,3,4,10
+Khalil Arnold,Legacy Early College,2021-22,,10,24.0,97,5,14,12,7,1,21,16,40,4,23
+Khalil Horton,Legacy Early College,2021-22,,7,16.14,47,6,3,8,5,2,19,8,16,6,24
+Kristian Hodges,Legacy Early College,2021-22,,10,13.6,32,8,5,10,3,2,13,4,16,7,24
+Perry Smith Jr,Legacy Early College,2021-22,,7,9.29,12,0,4,4,3,2,11,0,5,0,16
+Savon Sutton,Legacy Early College,2021-22,,10,23.9,79,9,21,25,11,3,24,12,19,7,28
+Zaylan Chaney,Legacy Early College,2021-22,,10,21.3,78,38,20,23,14,3,25,2,19,26,42
+Aiden Fletcher,Montverde Academy,2021-22,,1,3.0,2,0,1,0,0,0,0,0,0,0,1
+Amier Ali,Montverde Academy,2021-22,,4,8.25,12,6,0,1,1,1,3,3,4,5,6
+Bayley Crawford,Montverde Academy,2021-22,,3,3.0,3,0,0,1,0,0,1,1,1,0,2
+Dariq Whitehead,Montverde Academy,2021-22,,10,27.4,150,38,28,14,6,5,33,22,61,24,43
+Derik Queen,Montverde Academy,2021-22,,9,8.22,25,12,1,5,5,3,23,0,14,4,27
+Dillon Mitchell,Montverde Academy,2021-22,,10,26.7,71,14,6,6,6,14,42,1,47,6,78
+Dravyn Gibbs-Lawhorn,Montverde Academy,2021-22,,2,4.0,2,0,1,0,0,1,1,0,0,0,2
+Jalen Hood-Schfino,Montverde Academy,2021-22,,10,28.4,107,20,52,24,22,2,40,9,41,12,44
+KJ Evans,Montverde Academy,2021-22,,10,15.1,40,20,8,2,1,2,24,5,14,12,41
+Malik Reneau,Montverde Academy,2021-22,,10,23.1,90,27,10,17,10,9,42,2,45,17,69
+Mikkel Tyne,Montverde Academy,2021-22,,5,9.4,17,3,9,2,1,1,3,2,5,2,4
+Skyy Clark,Montverde Academy,2021-22,,4,21.75,19,4,19,9,3,1,5,2,4,3,8
+Vincent Iwuchukwu,Montverde Academy,2021-22,,7,18.86,38,19,1,7,4,8,21,0,20,14,41
+Caleb Foster,Oak Hill Academy,2021-22,,10,28.4,116,12,44,16,8,2,27,20,52,10,39
+Chris Livingston,Oak Hill Academy,2021-22,,10,27.1,109,37,22,30,9,7,49,12,51,26,65
+Christian Reeves,Oak Hill Academy,2021-22,,10,21.1,33,25,9,7,8,24,48,0,21,20,72
+Cordell Livingston,Oak Hill Academy,2021-22,,1,1.0,0,0,0,0,0,0,0,0,0,0,0
+Devin Ree,Oak Hill Academy,2021-22,,10,26.0,76,19,19,4,6,6,43,21,33,17,47
+Jeremy Gregory,Oak Hill Academy,2021-22,,9,14.67,49,16,6,5,5,3,27,0,21,11,34
+Jordan Marsh,Oak Hill Academy,2021-22,,9,8.89,23,9,10,5,4,2,3,4,15,7,7
+Judah Mintz,Oak Hill Academy,2021-22,,10,27.5,118,46,35,24,9,2,17,10,60,38,25
+Justin McBride,Oak Hill Academy,2021-22,,4,15.75,17,4,3,4,2,2,9,0,9,2,18
+Mercy Miller,Oak Hill Academy,2021-22,,3,3.67,7,6,1,0,0,1,2,0,1,4,4
+Ron Jessamy,Oak Hill Academy,2021-22,,1,3.0,2,0,0,0,0,0,0,0,2,0,1
+Tybo Bailey,Oak Hill Academy,2021-22,,2,14.5,6,0,5,0,3,0,4,1,4,0,6
+Armaan Bhakta,Sunrise Christian Academy,2021-22,,3,3.67,2,0,0,0,0,0,0,1,1,0,0
+Bobi Klintman,Sunrise Christian Academy,2021-22,,10,11.1,31,7,4,6,1,1,14,9,16,5,23
+Boubacar Keita,Sunrise Christian Academy,2021-22,,1,5.0,2,0,0,1,0,0,0,0,1,0,2
+Cam Corhen,Sunrise Christian Academy,2021-22,,10,19.1,42,8,5,13,5,2,28,6,23,5,42
+Dillon Hunter,Sunrise Christian Academy,2021-22,,10,22.4,43,18,37,9,13,2,22,3,11,11,23
+Eddy Pinedo,Sunrise Christian Academy,2021-22,,8,5.25,8,0,2,1,1,2,5,0,6,0,10
+Gradey Dick,Sunrise Christian Academy,2021-22,,10,28.1,128,28,17,12,18,8,28,37,59,20,39
+Jerome Beya,Sunrise Christian Academy,2021-22,,8,6.38,3,0,1,4,2,5,8,0,2,0,10
+Joe Zhang,Sunrise Christian Academy,2021-22,,2,4.0,4,0,0,2,0,0,0,0,1,0,2
+Layden Blocker,Sunrise Christian Academy,2021-22,,10,18.6,63,20,38,10,6,1,26,9,27,11,40
+Louie Tucker,Sunrise Christian Academy,2021-22,,3,1.33,0,0,0,0,0,0,0,0,0,0,1
+Mark Mitchell,Sunrise Christian Academy,2021-22,,10,26.7,118,61,24,16,9,2,46,4,58,43,75
+Noah Pick,Sunrise Christian Academy,2021-22,,2,4.0,1,0,1,0,0,0,0,0,0,0,0
+Scotty Middleton,Sunrise Christian Academy,2021-22,,10,21.1,61,6,15,10,5,2,28,13,30,5,30
+Aiden Sherrell,Wasatch Academy,2021-22,,6,16.0,17,6,3,6,3,3,8,2,7,5,16
+Anthony Wrzeszcz,Wasatch Academy,2021-22,,10,17.5,35,3,18,13,4,0,13,5,7,2,15
+Benedict Loh,Wasatch Academy,2021-22,,1,8.0,0,0,0,0,0,0,0,0,0,0,0
+Christopher Bunch,Wasatch Academy,2021-22,,8,26.13,95,5,4,23,3,5,19,20,28,5,22
+"Gayle,Roddy Jr",Wasatch Academy,2021-22,,1,32.0,16,12,3,4,4,0,7,1,9,10,8
+Jacob Antchak,Wasatch Academy,2021-22,,2,3.5,1,2,0,0,0,0,0,0,0,2,0
+"Je,Yi Huang",Wasatch Academy,2021-22,,3,22.33,5,1,3,10,1,0,3,0,2,0,4
+Keba Keita,Wasatch Academy,2021-22,,10,23.5,78,25,3,11,5,20,55,0,52,12,95
+Manuel Coronado,Wasatch Academy,2021-22,,2,1.5,1,1,0,1,0,0,0,0,1,0,0
+Matus Hronsky,Wasatch Academy,2021-22,,10,26.8,69,1,15,14,6,5,29,26,34,1,32
+Roddy Gayle Jr,Wasatch Academy,2021-22,,9,29.67,119,40,39,33,12,1,36,8,42,35,49
+Willie Lightfoot,Wasatch Academy,2021-22,,6,28.67,84,18,32,13,8,4,23,8,33,15,34
+Xinyi Li,Wasatch Academy,2021-22,,4,12.5,6,2,3,1,1,0,5,1,3,0,8
+Yi Huang,Wasatch Academy,2021-22,,4,8.0,1,0,2,2,0,0,3,0,1,0,4

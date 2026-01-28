@@ -1,0 +1,136 @@
+================================================================================
+JAQUEZ DEBUG - CHECKPOINT VALUES
+================================================================================
+
+Use these values to compare against your MATLAB output at each stage.
+
+================================================================================
+CHECKPOINT 1: DATA LOADING (Players per year after filter)
+================================================================================
+
+Year    Count   Filter
+----    -----   ------
+2013    380     G>=20, MP>=10
+2014    417     G>=20, MP>=10
+2015    391     G>=20, MP>=10
+2016    395     G>=20, MP>=10
+2017    397     G>=20, MP>=10
+2018    417     G>=20, MP>=10
+2019    385     G>=20, MP>=10
+2020    408     G>=20, MP>=10
+2021    429     G>=20, MP>=10
+2022    426     G>=20, MP>=10
+2023    422     G>=20, MP>=10
+2024    430     G>=20, MP>=10
+2025    374     G>=5, MP>=10  (current season)
+----
+TOTAL   5271    player-seasons
+
+================================================================================
+CHECKPOINT 2: JAQUEZ RAW STATS (directly from CSV)
+================================================================================
+
+IMPORTANT: Stats in CSV are ALREADY per-game, not totals!
+
+Year    G       MP      FGA     FTA     AST     TOV     STL     BLK     DRB
+----    --      --      ---     ---     ---     ---     ---     ---     ---
+2023    75      28.2    9.3     2.3     2.6     1.5     1.0     0.3     2.7
+2024    66      20.7    7.0     2.2     2.5     1.5     0.9     0.2     3.1
+2025    78      29.2    12.1    3.4     5.0     2.2     0.8     0.2     4.4
+
+================================================================================
+CHECKPOINT 3: JAQUEZ RAW AXIS VALUES (before ECDF)
+================================================================================
+
+Formulas:
+  raw_Off  = FGA + 0.44 * FTA
+  raw_Play = AST - 0.5 * TOV
+  raw_Def  = STL + BLK
+  raw_Reb  = DRB
+
+Year    raw_Off     raw_Play    raw_Def     raw_Reb
+----    -------     --------    -------     -------
+2023    10.31       1.85        1.30        2.70
+2024    7.97        1.75        1.10        3.10
+2025    13.60       3.90        1.00        4.40
+
+================================================================================
+CHECKPOINT 4: JAQUEZ PERCENTILE VALUES (after ECDF, per-season ranking)
+================================================================================
+
+ECDF formula: tiedrank(x) / n * 100
+Ranking is done WITHIN each season, not across all years.
+
+Year    YrsInLg Off     Play    Def     Reb     Radar
+----    ------- ---     ----    ---     ---     -----
+2023    1       64.2    59.4    60.4    46.2    57.6
+2024    2       45.3    60.4    45.2    57.1    52.0
+2025    3       75.4    87.6    38.5    78.8    70.1
+
+================================================================================
+CHECKPOINT 5: COMPARISON TO MARC'S EXPECTED VALUES
+================================================================================
+
+Year    Our Radar   Marc Expected   Diff        Status
+----    ---------   -------------   ----        ------
+Yr1     57.6        47              +10.6       DIFFER
+Yr2     52.0        52              +0.0        MATCH
+Yr3     70.1        60              +10.1       DIFFER
+
+================================================================================
+CHECKPOINT 6: YEAR-OVER-YEAR CHANGES
+================================================================================
+
+Change          Our Value   Marc Expected (implied)
+------          ---------   -----------------------
+Yr1 -> Yr2      -5.6        +5 (47 to 52)
+Yr2 -> Yr3      +18.1       +8 (52 to 60)
+
+Pattern: We see U-CURVE (dip then recovery)
+Marc expected: Smooth growth
+
+================================================================================
+CHECKPOINT 7: MODEL FIT (2025 season only)
+================================================================================
+
+Metric              Our Value       Marc Expected
+------              ---------       -------------
+n (players)         374             ~300
+R²                  86.1%           45-55%
+r (Radar->MP)       0.885           ~0.65
+
+================================================================================
+CHECKPOINT 8: BENCHMARK (Yr5 Rotation Players, 20+ MPG)
+================================================================================
+
+n = 357 players
+
+Axis        Avg Value
+----        ---------
+Off         67.3
+Play        60.5
+Def         62.8
+Reb         62.8
+Radar       63.3
+
+================================================================================
+KEY QUESTIONS FOR MARC
+================================================================================
+
+1. Are your CSV files the same? We're using:
+   - data/nba/nba_stats_{year}_regular.csv for 2013-2024
+   - data/nba/25-26 nba stats for eybl.csv for 2025
+
+2. Are your stats per-game or totals in the CSV?
+   - Ours are per-game (e.g., Luka 2024 has MP=37.5 with G=70)
+
+3. How do you handle "Jaime Jaquez" vs "Jaime Jaquez Jr."?
+   - We normalize by stripping "Jr.", "Sr." suffixes
+
+4. Do you rank per-season or across all years?
+   - We rank per-season (each year is its own pool)
+
+5. Is your ECDF: tiedrank(x) / n * 100?
+   - That's what we use
+
+================================================================================

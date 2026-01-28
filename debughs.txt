@@ -1,0 +1,188 @@
+═══════════════════════════════════════════════════════════════════════
+  HS DEBUG DUMP - Full Pipeline Checkpoints
+═══════════════════════════════════════════════════════════════════════
+
+CHECKPOINT 1: RAW DATA LOAD
+─────────────────────────────────────────────────────────────────────
+  File: hs_all_stats.csv
+  Rows: 680
+  Columns: Player, Team, Season, G, MP_total, MP, FG, FGA, ThreeP, ThreePA, TwoP, TwoPA, FT, FTA, PTS, ORB, DRB, TRB, AST, STL, BLK, TOV, FGPct, ThreePct, FTPct, TwoPct, eFG, TS, Poss, AST_TOV, hAST, TOVpct, FG_36, FGA_36, ThreeP_36, ThreePA_36, FT_36, FTA_36, PTS_36, ORB_36, DRB_36, TRB_36, AST_36, STL_36, BLK_36, TOV_36, Poss_36, PTS_poss, AST_poss, TOV_poss, STL_poss, BLK_poss, ScoreVol, DEF, DEF_36, PlayNet, PlayNet_36, MadeNBA, NBA_MP
+
+  FIRST 5 PLAYERS (raw):
+    [1] Anthony Felesi: G=5, MP=30.6, FGA=15.6, AST=3.4, STL=3.4, BLK=0.8, DRB=5.8
+    [2] Darius Acuff: G=12, MP=31.4, FGA=21.9, AST=5.0, STL=1.5, BLK=0.2, DRB=4.0
+    [3] Jordan Sigmon: G=4, MP=46.0, FGA=20.2, AST=4.8, STL=1.0, BLK=0.5, DRB=4.0
+    [4] Katrelle Harmon: G=4, MP=27.0, FGA=14.8, AST=3.8, STL=2.2, BLK=0.0, DRB=2.2
+    [5] Ferlandes Wright: G=5, MP=44.2, FGA=15.2, AST=3.4, STL=1.0, BLK=2.8, DRB=6.4
+
+CHECKPOINT 2: FILTER (G>=5, MP>=10)
+─────────────────────────────────────────────────────────────────────
+  Before filter: 680 rows
+  After filter:  468 rows
+  Removed: 212 rows
+
+CHECKPOINT 3: PER-GAME STATS
+─────────────────────────────────────────────────────────────────────
+  n = 468 players
+
+  PER-GAME STATS (first 10):
+  Player                FGA    FTA    AST    TOV    STL    BLK    DRB    MP
+  Anthony Felesi         3.12   1.44   0.68   0.40   0.68   0.16   1.16   30.6
+  Darius Acuff           1.83   0.37   0.42   0.22   0.12   0.01   0.33   31.4
+  Ferlandes Wright       3.04   0.48   0.68   0.08   0.20   0.56   1.28   44.2
+  Darius Acuff           1.46   0.46   0.44   0.27   0.10   0.03   0.21   30.6
+  Ethan Mgbako           2.84   0.68   0.60   0.40   0.36   0.12   0.92   28.6
+  boyuan zhang           2.97   1.42   0.39   0.50   0.08   0.11   0.78   25.8
+  Malachi Jordan         2.48   1.44   0.84   1.12   0.44   0.16   0.60   27.0
+  Luca Foster            3.00   0.76   0.40   0.16   0.08   0.12   0.68   37.6
+  John Mobley Jr.        1.18   0.49   0.42   0.22   0.12   0.01   0.17   30.8
+  Devin Cleveland        3.60   0.32   0.84   0.80   0.32   0.16   0.88   45.4
+
+  STAT RANGES:
+    FGA: [0.066, 4.440], mean=0.827, std=0.627
+    FTA: [0.000, 1.520], mean=0.248, std=0.241
+    AST: [0.000, 1.240], mean=0.212, std=0.200
+    TOV: [0.000, 1.840], mean=0.195, std=0.186
+    STL: [0.000, 0.680], mean=0.105, std=0.098
+    BLK: [0.000, 0.600], mean=0.053, std=0.068
+    DRB: [0.021, 1.640], mean=0.304, std=0.228
+    MP:  [10.000, 45.400], mean=22.252, std=6.851
+
+CHECKPOINT 4: RAW AXIS VALUES
+─────────────────────────────────────────────────────────────────────
+  FORMULAS:
+    raw_Off  = FGA + 0.44 * FTA
+    raw_Play = AST - 0.5 * TOV
+    raw_Def  = STL + BLK
+    raw_Reb  = DRB
+
+  RAW AXIS RANGES:
+    raw_Off:  [0.075, 4.510], mean=0.936, std=0.706
+    raw_Play: [-0.181, 1.000], mean=0.115, std=0.156
+    raw_Def:  [0.000, 0.880], mean=0.158, std=0.134
+    raw_Reb:  [0.021, 1.640], mean=0.304, std=0.228
+
+  RAW AXIS VALUES (first 10):
+  Player                raw_Off  raw_Play  raw_Def  raw_Reb
+  Anthony Felesi          3.754     0.480    0.840    1.160
+  Darius Acuff            1.988     0.309    0.139    0.333
+  Ferlandes Wright        3.251     0.640    0.760    1.280
+  Darius Acuff            1.660     0.309    0.132    0.208
+  Ethan Mgbako            3.139     0.400    0.480    0.920
+  boyuan zhang            3.596     0.139    0.194    0.778
+  Malachi Jordan          3.114     0.280    0.600    0.600
+  Luca Foster             3.334     0.320    0.200    0.680
+  John Mobley Jr.         1.394     0.306    0.132    0.167
+  Devin Cleveland         3.741     0.440    0.480    0.880
+
+CHECKPOINT 5: ECDF TRANSFORM (0-100 percentile)
+─────────────────────────────────────────────────────────────────────
+  ECDF FORMULA:
+    rank = tiedrank(x)
+    percentile = (rank / n) * 100
+
+  PERCENTILE RANGES (should be ~0-100):
+    Off:   [0.2, 100.0], mean=50.1
+    Play:  [0.2, 100.0], mean=50.1
+    Def:   [0.6, 100.0], mean=50.1
+    Reb:   [0.2, 100.0], mean=50.1
+    Radar: [6.9, 99.1], mean=50.1
+
+  PERCENTILE VALUES (first 10):
+  Player                 Off   Play    Def    Reb  Radar
+  Anthony Felesi         99.8   96.3   99.8   98.9   98.7
+  Darius Acuff           91.2   89.7   57.1   73.2   77.8
+  Ferlandes Wright       98.7   98.5   99.6   99.6   99.1
+  Darius Acuff           87.8   89.5   53.5   37.2   67.0
+  Ethan Mgbako           98.3   94.0   95.4   97.0   96.2
+  boyuan zhang           99.4   71.4   77.1   94.9   85.7
+  Malachi Jordan         98.1   87.8   97.8   90.3   93.5
+  Luca Foster            98.9   90.7   78.2   93.8   90.4
+  John Mobley Jr.        83.3   89.1   53.8   26.8   63.3
+  Devin Cleveland        99.6   94.9   95.4   96.2   96.5
+
+CHECKPOINT 6: LINEAR MODEL FIT
+─────────────────────────────────────────────────────────────────────
+  MODEL: MP = b0 + b1*Off + b2*Play + b3*Def + b4*Reb
+
+  X matrix (first 5 rows):
+    [ 99.8,  96.3,  99.8,  98.9]
+    [ 91.2,  89.7,  57.1,  73.2]
+    [ 98.7,  98.5,  99.6,  99.6]
+    [ 87.8,  89.5,  53.5,  37.2]
+    [ 98.3,  94.0,  95.4,  97.0]
+
+  y vector (first 5): [30.6, 31.4, 44.2, 30.6, 28.6]
+
+  FIT RESULTS:
+    n = 468
+    R² = 0.629585 (62.96%)
+    Adj R² = 0.626385 (62.64%)
+    RMSE = 4.1877
+    MSE = 17.5371
+
+  COEFFICIENTS:
+    b0 (Intercept) = 11.525009
+    b1 (Off)       = 0.131509  (p=0.0000)
+    b2 (Play)      = 0.023151  (p=0.0037)
+    b3 (Def)       = 0.020592  (p=0.0280)
+    b4 (Reb)       = 0.038825  (p=0.0002)
+
+CHECKPOINT 7: PREDICTIONS & RESIDUALS
+─────────────────────────────────────────────────────────────────────
+  PREDICTIONS (first 10):
+  Player                 MP_actual  MP_pred  Residual
+  Anthony Felesi           30.60     32.77    -2.17
+  Darius Acuff             31.40     29.62    +1.78
+  Ferlandes Wright         44.20     32.70   +11.50
+  Darius Acuff             30.60     27.69    +2.91
+  Ethan Mgbako             28.60     32.36    -3.76
+  boyuan zhang             25.83     31.52    -5.68
+  Malachi Jordan           27.00     31.97    -4.97
+  Luca Foster              37.60     31.89    +5.71
+  John Mobley Jr.          30.80     26.70    +4.10
+  Devin Cleveland          45.40     32.51   +12.89
+
+  RESIDUAL STATS:
+    Mean: 0.000000 (should be ~0)
+    Std:  4.1698
+    Min:  -12.7224
+    Max:  15.1980
+
+CHECKPOINT 8: CORRELATIONS
+─────────────────────────────────────────────────────────────────────
+  AXIS CORRELATIONS WITH MP:
+    Off   -> MP: r = 0.7758 (r² = 60.18%)
+    Play  -> MP: r = 0.4599 (r² = 21.15%)
+    Def   -> MP: r = 0.5742 (r² = 32.97%)
+    Reb   -> MP: r = 0.6380 (r² = 40.71%)
+    Radar -> MP: r = 0.7669 (r² = 58.81%)
+
+═══════════════════════════════════════════════════════════════════════
+  SUMMARY FOR REPLICATION
+═══════════════════════════════════════════════════════════════════════
+
+INPUT:
+  file = 'hs_all_stats.csv'
+  n_raw = 680
+  n_filtered = 468
+  filter = G >= 5 AND MP >= 10
+
+FORMULAS:
+  raw_Off  = FGA/G + 0.44 * FTA/G
+  raw_Play = AST/G - 0.5 * TOV/G
+  raw_Def  = STL/G + BLK/G
+  raw_Reb  = DRB/G
+  percentile = tiedrank(raw) / n * 100
+  Radar = mean([Off, Play, Def, Reb])
+
+EXPECTED OUTPUTS:
+  R² = 0.6296
+  RMSE = 4.1877
+  Radar->MP correlation = 0.7669
+
+COEFFICIENTS:
+  [11.525009, 0.131509, 0.023151, 0.020592, 0.038825]
+
+  Saved: hs_debug.mat
+>> 

@@ -1,0 +1,189 @@
+{
+  "eybl_seasons": [
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+  ],
+  "nba_seasons": [
+    "2012-13",
+    "2013-14",
+    "2014-15",
+    "2015-16",
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25"
+  ],
+  "unique_eybl_players": 611,
+  "matched_count": 14,
+  "matches": [
+    {
+      "name": "Andre Iguodala",
+      "clean_name": "andre iguodala",
+      "eybl_seasons": [
+        "2024-25"
+      ],
+      "nba_seasons": [
+        "2012-13",
+        "2013-14",
+        "2014-15",
+        "2015-16",
+        "2016-17",
+        "2017-18",
+        "2018-19",
+        "2019-20",
+        "2020-21"
+      ]
+    },
+    {
+      "name": "Jeremiah Fears",
+      "clean_name": "jeremiah fears",
+      "eybl_seasons": [
+        "2023-24"
+      ],
+      "nba_seasons": [
+        "2024-25"
+      ]
+    },
+    {
+      "name": "Tre Johnson",
+      "clean_name": "tre johnson",
+      "eybl_seasons": [
+        "2023-24"
+      ],
+      "nba_seasons": [
+        "2024-25"
+      ]
+    },
+    {
+      "name": "VJ Edgecombe",
+      "clean_name": "vj edgecombe",
+      "eybl_seasons": [
+        "2023-24",
+        "2022-23"
+      ],
+      "nba_seasons": [
+        "2024-25"
+      ]
+    },
+    {
+      "name": "Cooper Flagg",
+      "clean_name": "cooper flagg",
+      "eybl_seasons": [
+        "2023-24",
+        "2022-23"
+      ],
+      "nba_seasons": [
+        "2024-25"
+      ]
+    },
+    {
+      "name": "Derik Queen",
+      "clean_name": "derik queen",
+      "eybl_seasons": [
+        "2023-24",
+        "2022-23",
+        "2021-22"
+      ],
+      "nba_seasons": [
+        "2024-25"
+      ]
+    },
+    {
+      "name": "Liam McNeeley",
+      "clean_name": "liam mcneeley",
+      "eybl_seasons": [
+        "2023-24",
+        "2022-23"
+      ],
+      "nba_seasons": [
+        "2024-25"
+      ]
+    },
+    {
+      "name": "Chris Johnson",
+      "clean_name": "chris johnson",
+      "eybl_seasons": [
+        "2022-23"
+      ],
+      "nba_seasons": [
+        "2012-13",
+        "2013-14",
+        "2014-15"
+      ]
+    },
+    {
+      "name": "Matas Buzelis",
+      "clean_name": "matas buzelis",
+      "eybl_seasons": [
+        "2022-23"
+      ],
+      "nba_seasons": [
+        "2023-24",
+        "2024-25"
+      ]
+    },
+    {
+      "name": "Collin Murray-Boyles",
+      "clean_name": "collin murrayboyles",
+      "eybl_seasons": [
+        "2022-23"
+      ],
+      "nba_seasons": [
+        "2024-25"
+      ]
+    },
+    {
+      "name": "Jarace Walker",
+      "clean_name": "jarace walker",
+      "eybl_seasons": [
+        "2021-22"
+      ],
+      "nba_seasons": [
+        "2022-23",
+        "2023-24",
+        "2024-25"
+      ]
+    },
+    {
+      "name": "Jett Howard",
+      "clean_name": "jett howard",
+      "eybl_seasons": [
+        "2021-22"
+      ],
+      "nba_seasons": [
+        "2023-24",
+        "2024-25"
+      ]
+    },
+    {
+      "name": "Dariq Whitehead",
+      "clean_name": "dariq whitehead",
+      "eybl_seasons": [
+        "2021-22"
+      ],
+      "nba_seasons": [
+        "2023-24"
+      ]
+    },
+    {
+      "name": "Gradey Dick",
+      "clean_name": "gradey dick",
+      "eybl_seasons": [
+        "2021-22"
+      ],
+      "nba_seasons": [
+        "2022-23",
+        "2023-24",
+        "2024-25"
+      ]
+    }
+  ]
+}
